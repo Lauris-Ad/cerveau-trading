@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-27 14:39",
+ "maj": "2026-11-28 22:59",
  "cycles": [
   {
    "n": 1,
@@ -773,6 +773,39 @@
     }
    ],
    "date": "2026-11-27"
+  },
+  {
+   "n": 48,
+   "axe": "C",
+   "titre": "H5 premier retour sur une balance : confirmée selon ses règles, mais pas mieux que le hasard",
+   "dire": "Le premier retour sur une balance rebondit bien plus que les suivants, comme le disait le Discord, mais pas plus qu'une heure prise au hasard, donc on n'en tire pas de stratégie.",
+   "agents": [
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": "NO-GO pour en faire une stratégie"
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "pour",
+     "issue": ""
+    },
+    {
+     "id": "knowledge-keeper",
+     "issue": ""
+    },
+    {
+     "id": "donc",
+     "issue": ""
+    }
+   ],
+   "date": "2026-11-29"
   }
  ],
  "strategies": {
@@ -781,5 +814,5 @@
   "candidates": 0,
   "variantes": 27
  },
- "prochaine": "Observation H5 premier retour sur une balance (BTC, ETH, SOL 1 h)"
+ "prochaine": "Backtest H7 fausse sortie de l'opening range US (BTC 5 min) : basse priorité, coûts"
 }
