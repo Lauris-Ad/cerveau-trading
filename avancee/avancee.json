@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28 22:59",
+ "maj": "2026-11-29 13:38",
  "cycles": [
   {
    "n": 1,
@@ -803,6 +803,31 @@
     {
      "id": "donc",
      "issue": ""
+    }
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "n": 49,
+   "axe": "A",
+   "titre": "Carte « Santé du système » dans le dashboard, CTO réveillé",
+   "dire": "Le dashboard montre maintenant, dans la santé des collecteurs, si les tâches du PC tournent, s'il y a des erreurs et quels agents dorment ; pour le téléphone, il faut toujours que tu installes Tailscale.",
+   "agents": [
+    {
+     "id": "cto",
+     "issue": "réveillé après plus de 7 jours de sommeil"
+    },
+    {
+     "id": "markets-prompt-smith",
+     "issue": "consigne"
+    },
+    {
+     "id": "hocs",
+     "issue": "GO"
+    },
+    {
+     "id": "knowledge-keeper",
+     "issue": "rôles tenus par la session PC"
     }
    ],
    "date": "2026-11-29"
