@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30 09:20",
+ "maj": "2026-11-30 13:58",
  "cycles": [
   {
    "n": 1,
@@ -831,13 +831,70 @@
     }
    ],
    "date": "2026-11-29"
+  },
+  {
+   "n": 51,
+   "axe": "C",
+   "titre": "Veille TikTok bleriot04",
+   "dire": "La vidéo montre surtout quelqu'un qui conçoit un outil avec une IA, avec des chiffres simulés ; j'ai testé son « cône de 200 analogues » sur le Nasdaq et le S&P : il perd après frais et fait moins bien que le hasard, donc archivé, mais tu gagnes une leçon sur les prévisions en fourchette, un exercice TradingView et un contrôle de qualité des données dans le dashboard.",
+   "agents": [
+    {
+     "id": "markets-veille",
+     "issue": "session PC"
+    },
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    },
+    {
+     "id": "markets-data-dashboard",
+     "issue": ""
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": ""
+    },
+    {
+     "id": "pour",
+     "issue": ""
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "aucun",
+     "issue": ""
+    },
+    {
+     "id": "md",
+     "issue": ""
+    },
+    {
+     "id": "aucun",
+     "issue": ""
+    },
+    {
+     "id": "liaison",
+     "issue": ""
+    },
+    {
+     "id": "pour",
+     "issue": ""
+    },
+    {
+     "id": "knowledge-keeper",
+     "issue": ""
+    }
+   ],
+   "date": "2026-11-30"
   }
  ],
  "strategies": {
-  "testees": 20,
-  "archivees": 20,
+  "testees": 21,
+  "archivees": 21,
   "candidates": 0,
-  "variantes": 27
+  "variantes": 28
  },
- "prochaine": "Prochaine (cycle 51) : épisodes e09-e10 en complément de la leçon 10 (niveaux gamma et flux) ; axe B sans rien depuis le cycle 45"
+ "prochaine": "Prochaine (cycle 52) : épisodes e09-e10 en complément de la leçon 10 (niveaux gamma et flux) ; décalée par la veille TikTok du cycle 51 (qui a quand même produit la leçon 41)"
 }
