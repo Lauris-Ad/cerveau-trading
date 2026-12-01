@@ -1,77 +1,75 @@
 ---
 id: e09
 numero: 9
-titre: "Gamma, partie 4 : niveaux valides et flux de primes"
-description: "Leçon 10, parties 1 à 3 : la méthode TikTok en trois règles, pourquoi l'open interest compte, et ce que vaut le flux de primes gratuit."
-date: 2026-11-16
+titre: "Gamma : quand les niveaux vieillissent"
+description: "Complément de la leçon 10 : la dernière photo du 19 novembre, deux walls au même strike, une chaîne vide qui faisait mentir les niveaux, notre formule vérifiée, et pourquoi un niveau de dix jours n'est plus un niveau. Trois erreurs et un exercice."
+date: 2026-12-01
 sources:
   - "02 - Leçons/10 - Gamma, niveaux, flux et confirmation.md"
+  - "02 - Leçons/17 - Régimes de gamma, flip et walls.md"
+  - "Outil/archives_gamma/niveaux.csv"
 ---
 
 ## Accroche
 
 Bienvenue dans le cerveau trading. Épisode 9.
 
-Tu m'as envoyé une vidéo TikTok sur le gamma. Elle donne trois règles. Un : tous les niveaux ne se valent pas, garde ceux où l'open interest est le plus fort. Deux : le gamma seul ne suffit pas, regarde dans quel sens va l'argent des options. Trois : attends que le prix confirme avant d'entrer.
+Cet épisode ne relit pas ta leçon 10. Il suppose que tu sais déjà ce qu'est un niveau valide, un frein, un accélérateur, et le flux de primes. Ici, on regarde ce qui est arrivé à nos niveaux gamma en vrai, ces deux dernières semaines. Quatre choses que la leçon ne dit pas : ce que montre notre dernière photo, comment une donnée vide a failli nous tromper, comment on a vérifié notre propre formule, et pourquoi un niveau vieillit.
 
-Ces règles sont raisonnables. Mais la vidéo ne montre aucun résultat : ni nombre de trades, ni gain moyen après frais. Dans cet épisode, on regarde les deux premières règles, ce que la recherche en dit, et ce qu'on a ajouté à ton dashboard.
+## La dernière photo
 
-## Idée 1
+Depuis le 20 novembre, le Cboe refuse l'accès gratuit à son ordinateur, avec une page de blocage. On ne contourne pas ce blocage : le collecteur réessaie une fois par heure, c'est tout. Notre dernière photo date donc du 19 novembre, à 21 heures 55, heure de Paris.
 
-Première règle : les niveaux valides.
+Ce soir-là, le S&P 500 est à 7 182. Le point de bascule du gamma, le zéro gamma, est à 7 453. Le prix est donc environ 3,6 pour cent en dessous. Le GEX total est d'environ moins 122 milliards de dollars : régime négatif, celui où, en théorie, les dealers amplifient les mouvements.
 
-Rappel de la formule : le GEX d'un strike, c'est le gamma, multiplié par l'open interest, par 100, par le prix au carré et par 1 pour cent.
+Le détail curieux, c'est que le call wall et le put wall tombent sur le même strike : 7 000. Même chose sur le Nasdaq 100 : 27 000 pour les deux. Un chiffre rond attire beaucoup de contrats, des deux côtés. Un niveau qui est à la fois le plus gros mur de calls et le plus gros mur de puts, ça ne dit pas « le prix va rebondir ici ». Ça dit seulement : beaucoup de gens ont parié autour de ce chiffre rond.
 
-Un strike peut avoir un gros gamma parce qu'il est tout près du prix et expire bientôt, mais très peu de contrats ouverts. Derrière, il y a alors peu de couverture réelle. Un strike avec beaucoup de contrats ouverts, c'est beaucoup de couverture à ajuster quand le prix s'en approche.
+## Une chaîne vide qui mentait
 
-La recherche donne un indice. Ni, Pearson et Poteshman, dans le Journal of Financial Economics en 2005, montrent que les jours d'expiration, les actions avec options cotées clôturent plus souvent près d'un strike. Le déplacement moyen est d'au moins 0,165 pour cent. Ils l'expliquent par la couverture des teneurs de marché, et par des manipulations. Attention : c'est mesuré les jours d'expiration, sur des actions. Ce n'est pas la preuve que chaque grand strike arrête le S&P 500.
+Le 17 novembre, vers 9 heures 45 à New York, le Cboe nous a renvoyé une chaîne d'options avec un open interest à zéro partout. Le calcul a tourné quand même, et il a écrit un GEX de zéro. Sur le graphique, ça ressemblait à un régime qui bascule. En réalité, c'était juste une donnée vide.
 
-## Dans ton dashboard
+Depuis, le collecteur refuse une chaîne vide, et les lignes fausses ont été retirées, avec une sauvegarde. La leçon est simple : avant de lire un niveau, regarde d'où vient le chiffre et à quelle heure. Un changement brutal du gamma, c'est souvent d'abord un problème de données.
 
-Dans l'onglet Options, une nouvelle carte s'appelle « Niveaux valides ». À plus ou moins 5 pour cent du prix, elle garde les strikes dont l'open interest est dans les 20 pour cent les plus forts, puis les 5 plus gros GEX nets.
+## Notre formule, vérifiée
 
-Chaque niveau est marqué frein, si le GEX net est positif, ou accélérateur, s'il est négatif.
+On calcule nous-mêmes le gamma de chaque option, avec la formule de Black et Scholes. Le Cboe donne aussi son propre gamma. On a comparé les deux sur les options proches du prix : la corrélation est de 0,997. Nos niveaux ne sont donc pas faux à cause du calcul.
 
-Exemple réel, le 13 novembre à 16 heures 45 : le SPX est à 7 520. Les 5 niveaux valides sont tous des accélérateurs. Le plus gros est 7 500, juste en dessous du prix, avec 8 pour cent de tout le GEX de la zone.
+Mais un calcul juste sur une hypothèse fragile reste fragile. On suppose toujours, comme SqueezeMetrics, que les dealers sont acheteurs des calls et vendeurs des puts. Leur position réelle, personne ne la publie gratuitement.
 
-## Idée 2
+## Un niveau vieillit
 
-Deuxième règle : le flux de primes.
+L'open interest change chaque jour. Des options expirent, d'autres s'ouvrent. Le zéro gamma bouge avec le prix, parce que le gamma de chaque option dépend de la distance au prix.
 
-La prime, c'est le prix d'une option, payé par l'acheteur au vendeur. Les outils payants de la vidéo regardent chaque transaction en direct, et la classent : achetée au prix vendeur, ou vendue au prix acheteur. Ça demande toutes les transactions en temps réel, et c'est payant.
+Une photo de dix jours n'est donc plus un niveau d'aujourd'hui. C'est pour ça que ton dashboard affiche la date de la photo quand le Cboe ne répond pas. Le 7 000 du 19 novembre n'est peut-être plus le plus gros mur. Et les options qui ont expiré depuis ont disparu de la chaîne.
 
-La recherche dit que c'est justement ce sens qui compte. Pan et Poteshman, dans la Review of Financial Studies en 2006, ont utilisé des données non publiques du Cboe, qui disent qui achète pour ouvrir une position. Les actions avec peu de puts achetés ont battu les autres de plus de 0,40 pour cent le lendemain, et de plus de 1 pour cent sur la semaine. Mais ils concluent que l'effet vient surtout d'informations privées, et que la partie visible publiquement en contient beaucoup moins.
+## Trois erreurs fréquentes
 
-## Dans ton dashboard
+Première erreur : lire une vieille photo comme si elle était en direct. Regarde toujours l'heure de la photo avant le chiffre.
 
-Notre version gratuite s'appelle « Flux de primes depuis l'ouverture ». Pour chaque option, on multiplie le volume du jour par le prix milieu et par 100. Puis on compare les calls hors de la monnaie aux puts hors de la monnaie. Plus de 1,2 fois plus de calls : penchant calls. L'inverse : penchant puts.
+Deuxième erreur : croire qu'un gros mur arrête le prix. Le 19 novembre, le prix était déjà loin sous le zéro gamma. Un niveau dit où il y a des contrats, pas où le prix va s'arrêter.
 
-La limite est majeure : on ne sait pas qui a acheté. Une grosse prime de puts peut venir d'un fonds qui achète une protection, ou d'un autre qui vend des puts pour encaisser la prime. Ce n'est donc pas un flux haussier ou baissier.
+Troisième erreur : croire un changement brutal sans vérifier la donnée. La chaîne vide du 17 novembre aurait pu passer pour un signal.
 
-Le 13 novembre à 16 heures 45, sur le SPX : 774 millions de dollars de puts contre 378 millions de calls. Penchant puts.
+## Exercice sur ton dashboard
+
+Ouvre l'onglet Options. Note la date et l'heure de la photo affichée, puis l'écart entre le prix et le zéro gamma, en pour cent. Fais-le trois jours de suite. Si la date ne change pas, c'est que le Cboe bloque encore : note-le aussi. Tu n'en tires aucun trade. Tu apprends à dater un niveau avant de le croire.
 
 ## Questions
 
-Trois questions, tirées du quiz de ta leçon.
+Deux questions nouvelles, qui ne sont pas dans ton quiz.
 
-Question 1. Pourquoi un strike avec un gros gamma mais peu d'open interest est-il un niveau faible ?
-
-[pause 8]
-
-Réponse : parce qu'il y a peu de contrats derrière, donc peu de couverture réelle à ajuster quand le prix s'en approche.
-
-Question 2. Que veut dire « penchant puts » dans ton dashboard ?
+Question 1. Le call wall et le put wall sont au même strike, 7 000. Qu'est-ce que ça t'apprend ?
 
 [pause 8]
 
-Réponse : plus de primes échangées sur les puts hors de la monnaie que sur les calls. Ce n'est pas forcément baissier : on ne sait pas si ces puts ont été achetés ou vendus.
+Réponse : que beaucoup de contrats se concentrent sur ce chiffre rond, des deux côtés. Ça ne dit pas que le prix va s'y arrêter.
 
-Question 3. Pourquoi les données de Pan et Poteshman contenaient-elles plus d'information que notre flux gratuit ?
+Question 2. Le gamma total passe d'un coup à zéro. Quelle est la première chose à vérifier ?
 
 [pause 8]
 
-Réponse : elles disaient qui achetait pour ouvrir une position. Notre source gratuite donne seulement le volume, sans le sens.
+Réponse : la donnée elle-même. Une chaîne vide, avec un open interest à zéro, donne un GEX de zéro sans que le marché ait changé.
 
 ## Fin
 
-Dans l'épisode 10, la troisième règle : la confirmation, ce que la recherche dit de la couverture des dealers, et comment on va tester tout ça. La note complète est dans ton coffre, leçon 10. À bientôt.
+La leçon 10 complète est dans ton coffre, avec ses sources, et la leçon 17 parle des walls et du flip. Dans l'épisode 10, on verra comment tester une confirmation sur un niveau sans se raconter d'histoire. À bientôt.

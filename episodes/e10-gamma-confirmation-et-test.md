@@ -1,75 +1,80 @@
 ---
 id: e10
 numero: 10
-titre: "Gamma, partie 5 : la confirmation et le test honnête"
-description: "Leçon 10, parties 4 à 6 : attendre la confirmation, ce que dit la recherche sur la couverture des dealers, le gratuit contre le payant, et la règle pré-enregistrée."
-date: 2026-11-16
+titre: "Gamma : tester une confirmation sans se raconter d'histoire"
+description: "Complément de la leçon 10 : ce que coûte notre règle pré-enregistrée en R, le niveau témoin vu sur les gaps NWOG et NDOG, le premier retour sur une balance qui ne bat pas le hasard, et pourquoi le compteur des séances est arrêté. Trois erreurs et un exercice."
+date: 2026-12-01
 sources:
   - "02 - Leçons/10 - Gamma, niveaux, flux et confirmation.md"
+  - "02 - Leçons/40 - Les gaps d'ouverture NWOG et NDOG.md"
+  - "09 - Idées de stratégies/Gamma - niveaux, flux et confirmation.md"
+  - "JOURNAL.md, cycle 48"
 ---
 
 ## Accroche
 
-Bienvenue dans le cerveau trading. Épisode 10, suite de la méthode TikTok sur le gamma.
+Bienvenue dans le cerveau trading. Épisode 10.
 
-Dans l'épisode 9, on a vu les niveaux valides et le flux de primes. Aujourd'hui, la troisième règle, la confirmation. Puis le tableau honnête de ce qu'on peut faire gratuitement, et la façon dont on va tester la méthode.
+Ta leçon 10 se termine sur une règle écrite à l'avance : un niveau valide touché, une confirmation, un stop, un objectif. Cet épisode ne la relit pas. Il pose quatre questions que la leçon ne pose pas. Combien cette règle paie-t-elle en frais ? Comment savoir si un niveau attire vraiment le prix ? Une confirmation fait-elle mieux que le hasard ? Et pourquoi le test n'a toujours pas commencé ?
 
-## Idée 1
+## Les frais en R
 
-La confirmation.
+Reprends la règle. On entre quand le prix s'est éloigné du niveau d'au moins 0,10 pour cent. Le stop est de l'autre côté du niveau, à 0,15 pour cent. Le risque est donc d'environ 0,25 pour cent du prix.
 
-Ne pas acheter parce que le prix touche un niveau, mais attendre qu'il reparte du niveau. On rate une partie du mouvement, mais on évite d'entrer quand le niveau ne tient pas.
+Nos frais d'aller-retour font 0,30 pour cent. Divisés par 0,25, ça fait 1,2 R. Chaque trade commence avec une perte de plus d'un R. L'objectif est de 2 R : un trade gagnant ne garde donc qu'environ 0,8 R une fois les frais payés.
 
-## Ce que dit la recherche
+Au coût d'un future, environ 0,02 pour cent, les frais ne pèsent qu'environ 0,08 R. C'est le même piège que l'ouverture américaine de l'épisode 8 : avec un stop aussi serré, le marché et le coût décident du verdict ensemble.
 
-Deux travaux éclairent cette règle.
+## Le niveau témoin
 
-Baltussen, Da, Lammers et Martens, dans le Journal of Financial Economics en 2021, ont étudié plus de 60 futures, actions, obligations, matières premières et devises, de 1974 à 2020. Le rendement de la journée prédit celui de la dernière demi-heure. Ils relient cet élan à la couverture des teneurs de marché quand ils sont courts en gamma : ils doivent acheter quand ça monte, et vendre quand ça baisse.
+Pour savoir si un niveau attire le prix, il ne suffit pas de compter combien de fois il est touché. Il faut un témoin : le même écart, placé de l'autre côté du prix.
 
-Barbon et Buraschi, dans un document de travail de 2021 appelé Gamma Fragility, trouvent la même chose côté actions. Quand les dealers sont courts en gamma et que le marché est peu liquide, le prix a tendance à continuer. Quand ils sont longs en gamma, il a tendance à revenir.
+On l'a fait sur les gaps d'ouverture du Nasdaq et du S&P 500. Les gaps du soir étaient comblés 88,6 pour cent du temps. Le témoin, lui, était touché 91,6 pour cent du temps. Pour les gaps du week-end : 91,8 pour cent contre 90,9. Pas d'aimant. Le prix bouge, et il traverse ce qui est proche.
 
-En résumé : un frein pourrait plutôt faire rebondir le prix, un accélérateur plutôt le laisser passer. La confirmation sert à voir lequel des deux se produit aujourd'hui.
+Nos niveaux gamma passeront par le même contrôle. Un wall touché souvent ne prouve rien si un niveau tiré au hasard, à la même distance, est touché aussi souvent.
 
-## Idée 2
+## La confirmation contre le hasard
 
-Le gratuit contre le payant.
+Le cycle 48 a testé une idée proche : le premier retour du prix sur une zone d'équilibre, sur le bitcoin, l'ether et le solana en 1 heure. Le premier retour rebondit en médiane de 0,96 pour cent. Les retours suivants, de 0,78 pour cent. On dirait que le premier contact compte.
 
-Le GEX par strike : oui, on l'a, avec la chaîne Cboe différée. Les niveaux à fort open interest : oui, c'est la nouvelle carte. Le flux de primes haussier ou baissier : seulement une approximation, puisqu'on ne sait pas qui achète. Le classement des actions par primes : non, il faudrait toutes les chaînes en direct. Et la confirmation sur le future NQ en direct : non plus. Nous confirmerons sur l'indice, avec une photo toutes les 15 minutes, elle-même différée de 15 minutes. C'est plus lent, et ce retard sera compté dans le test.
+Mais une heure prise au hasard rebondit d'environ 1,05 pour cent. Le premier retour n'a donc aucun avantage. Ce sont les retours suivants qui font moins bien que le hasard. Sans la comparaison au hasard, on aurait cru à un signal.
 
-## Idée 3
+C'est exactement ce qu'on fera avec la confirmation sur un niveau gamma : comparer au même mouvement, pris à des heures sans niveau.
 
-Le test honnête.
+## Le compteur arrêté
 
-La règle complète est écrite avant tout test, dans ta fiche d'idée. Un niveau valide est touché, à 0,10 pour cent près. Quinze minutes plus tard, le prix s'en est éloigné d'au moins 0,10 pour cent : c'est la confirmation, et elle donne le sens. Le flux ne doit pas être contraire. On entre à la photo suivante, pour compter le retard des données. Le stop est de l'autre côté du niveau, à 0,15 pour cent. L'objectif est de 2 fois le risque. Et on sort avant la clôture.
+La règle exige au moins 100 trades. On a prévu de lancer le test à partir de 21 séances d'archives. Le collecteur a commencé le 13 novembre, et le Cboe nous bloque depuis le 20. On n'a donc qu'environ une semaine de séances, et le compteur ne bouge plus.
 
-Une seule variante. Les critères ne changent pas : au moins 100 trades, et 0,30 pour cent de coûts par aller-retour. Le collecteur aura assez de photos vers la mi-décembre. Avant ça, aucun verdict.
+Les dates prévues ne tiennent plus. On ne les remplacera pas par des données inventées ni par un test sur trop peu de séances. Une source de secours gratuite est à l'étude. Rien de payant ne sera pris sans ton accord.
 
-## Mon avis
+## Trois erreurs fréquentes
 
-Les trois règles de la vidéo sont du bon sens de gestion du risque. Et la recherche confirme que la couverture des dealers déplace bien les prix, à certains moments. Mais bon sens plus effet réel ne veut pas dire méthode rentable après frais. La seule réponse qui compte viendra du backtest.
+Première erreur : juger un niveau au nombre de fois où il est touché. Sans témoin, ce chiffre ne dit rien.
+
+Deuxième erreur : serrer le stop pour que la confirmation coûte moins cher. En R, les frais grossissent d'autant.
+
+Troisième erreur : lancer le test avant d'avoir assez de séances, parce qu'on est impatient. Un résultat sur trop peu de trades, c'est du bruit.
+
+## Exercice sur ton dashboard
+
+Ouvre l'onglet Ouverture US, et regarde les gaps NWOG tracés en bleu. Choisis-en un. Note sa distance au prix d'ouverture, puis place mentalement un témoin à la même distance, de l'autre côté. Le lendemain, regarde lequel des deux le prix a touché. Fais-le cinq fois et note-le dans ton journal. Tu n'en tires aucun trade : tu entraînes ton œil à penser témoin.
 
 ## Questions
 
-Trois questions, tirées du quiz de ta leçon.
+Deux questions nouvelles, qui ne sont pas dans ton quiz.
 
-Question 1. Selon Baltussen et ses co-auteurs, que se passe-t-il quand les dealers sont courts en gamma ?
-
-[pause 8]
-
-Réponse : leur couverture les oblige à acheter quand ça monte et à vendre quand ça baisse. Ça crée un élan, surtout en fin de journée.
-
-Question 2. Pourquoi notre confirmation est-elle plus lente que celle de la vidéo ?
+Question 1. Ton stop est à 0,25 pour cent et tes frais à 0,30 pour cent. Combien de R te coûte chaque trade avant que le marché bouge ?
 
 [pause 8]
 
-Réponse : nos données gratuites sont différées de 15 minutes, et le collecteur ne prend qu'une photo toutes les 15 minutes, sur l'indice et pas sur le future.
+Réponse : 1,2 R. 0,30 divisé par 0,25.
 
-Question 3. La vidéo prouve-t-elle que la méthode gagne de l'argent ?
+Question 2. Le premier retour sur une zone rebondit plus que les suivants. Pourquoi n'est-ce pas un signal ?
 
 [pause 8]
 
-Réponse : non. Elle ne montre aucun chiffre. Il faut un backtest avec des règles écrites à l'avance, au moins 100 trades, et les coûts.
+Réponse : parce qu'une heure prise au hasard rebondit autant, voire un peu plus. Le premier retour ne bat pas le hasard.
 
 ## Fin
 
-C'est la fin de la leçon 10. La note complète, avec toutes les sources, est dans ton coffre. Le lien est dans la description. À bientôt.
+La leçon 10 complète est dans ton coffre, avec la règle pré-enregistrée. Les gaps sont dans la leçon 40. Quand le Cboe ou une source de secours reviendra, le compteur reprendra, et tu entendras le verdict ici. À bientôt.
