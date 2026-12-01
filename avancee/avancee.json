@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30 13:58",
+ "maj": "2026-12-01 13:15",
  "cycles": [
   {
    "n": 1,
@@ -888,6 +888,27 @@
     }
    ],
    "date": "2026-11-30"
+  },
+  {
+   "n": 52,
+   "axe": "B",
+   "titre": "Épisodes 9 et 10 en complément de la leçon 10",
+   "dire": "Deux nouveaux épisodes du podcast complètent la leçon sur les niveaux gamma avec nos vraies photos et nos vrais tests, et Cboe nous bloque toujours, donc la solution de rechange devient la prochaine priorité après le contrôle de nuit.",
+   "agents": [
+    {
+     "id": "markets-pedagogue",
+     "issue": ""
+    },
+    {
+     "id": "hocs",
+     "issue": "GO"
+    },
+    {
+     "id": "knowledge-keeper",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-01"
   }
  ],
  "strategies": {
@@ -896,5 +917,5 @@
   "candidates": 0,
   "variantes": 28
  },
- "prochaine": "Prochaine (cycle 52) : épisodes e09-e10 en complément de la leçon 10 (niveaux gamma et flux) ; décalée par la veille TikTok du cycle 51 (qui a quand même produit la leçon 41)"
+ "prochaine": "Prochaine (cycle 53) : contrôle de nuit n° 4 : lancer controletaches.py chaque jour après Trading maj donnees (tâche cachée, WakeToRun faux), alerte Windows seulement s'il y a une alerte ; la carte Santé du système resterait ainsi à jour"
 }
