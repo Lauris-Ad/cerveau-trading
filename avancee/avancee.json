@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01 13:15",
+ "maj": "2026-12-04 17:50",
  "cycles": [
   {
    "n": 1,
@@ -909,13 +909,51 @@
     }
    ],
    "date": "2026-12-01"
+  },
+  {
+   "n": 53,
+   "axe": "A",
+   "titre": "Yahoo en secours pour le gamma",
+   "dire": "Le dashboard montre de nouveau des niveaux gamma du jour grâce à Yahoo, avec la mention « Source : Yahoo (secours, OI de la veille) », et Cboe reprendra sa place tout seul dès qu'il répondra.",
+   "agents": [
+    {
+     "id": "cto",
+     "issue": ""
+    },
+    {
+     "id": "markets-bot-dev",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "n": 54,
+   "axe": "C",
+   "titre": "Usine à stratégies",
+   "dire": "Tu peux maintenant me donner une idée en une phrase ou un lien et elle sera testée automatiquement avec nos règles ; le premier lot de 6 idées connues a échoué, la meilleure (forte hausse avec gros volume) gagne en moyenne mais pas assez nettement pour exclure la chance.",
+   "agents": [
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    },
+    {
+     "id": "markets-bot-dev",
+     "issue": ""
+    },
+    {
+     "id": "knowledge-keeper",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-04"
   }
  ],
  "strategies": {
-  "testees": 21,
-  "archivees": 21,
+  "testees": 29,
+  "archivees": 29,
   "candidates": 0,
-  "variantes": 28
+  "variantes": 37
  },
- "prochaine": "Prochaine (cycle 53) : contrôle de nuit n° 4 : lancer controletaches.py chaque jour après Trading maj donnees (tâche cachée, WakeToRun faux), alerte Windows seulement s'il y a une alerte ; la carte Santé du système resterait ainsi à jour"
+ "prochaine": "Prochaine (cycle 55) : contrôle de nuit n° 4 : lancer controletaches.py chaque jour après Trading maj donnees (tâche cachée, WakeToRun faux), alerte Windows seulement s'il y a une alerte ; la carte Santé du système resterait ainsi à jour"
 }
