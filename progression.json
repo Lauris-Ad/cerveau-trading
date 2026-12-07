@@ -7,9 +7,10 @@
   "04",
   "05",
   "06",
-  "07"
+  "07",
+  "08"
  ],
- "lecon_en_cours": "08",
+ "lecon_en_cours": "09",
  "historique": [
   {
    "date": "2026-11-16",
@@ -18,6 +19,10 @@
   {
    "date": "2026-11-27",
    "evenement": "Leçon 07 validée sur la parole de Lauris (« j'ai compris »), sans reprendre le quiz ; leçon 08 en cours."
+  },
+  {
+   "date": "2026-12-07",
+   "evenement": "Leçon 08 validée : quiz à 8/8 après trois essais le même jour (questions 1, 2, 5 et 7 refaites), validation demandée par Lauris sans attendre un second jour ; leçon 09 en cours."
   }
  ]
 }
