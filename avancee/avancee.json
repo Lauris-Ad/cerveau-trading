@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04 17:50",
+ "maj": "2026-12-08 02:09",
  "cycles": [
   {
    "n": 1,
@@ -947,13 +947,68 @@
     }
    ],
    "date": "2026-12-04"
+  },
+  {
+   "n": 55,
+   "axe": "A",
+   "titre": "Contrôle quotidien des tâches",
+   "dire": "Chaque matin à 8 h 15, le PC vérifie tout seul que les tâches du projet tournent ; tu n'auras une bulle Windows que si quelque chose cloche.",
+   "agents": [
+    {
+     "id": "cto",
+     "issue": ""
+    },
+    {
+     "id": "markets-bot-dev",
+     "issue": "rôles tenus par la session PC"
+    }
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "n": 56,
+   "axe": "C",
+   "titre": "Usine, lot 2",
+   "dire": "Quatre nouvelles idées testées cette nuit, dont une sur le funding et une sur les indices ; aucune ne passe, la meilleure (un MACD rapide dans la tendance) gagne en moyenne mais pas mieux qu'en achetant au hasard.",
+   "agents": [
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    },
+    {
+     "id": "markets-veille",
+     "issue": ""
+    },
+    {
+     "id": "knowledge-keeper",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "n": 57,
+   "axe": "B",
+   "titre": "Leçon 42, les tests multiples",
+   "dire": "Nouvelle leçon courte sur pourquoi on est de plus en plus sévère à chaque idée testée, avec nos vrais chiffres ; et ta leçon 08 est à 8/8, il ne manque que ton « oui » pour passer à la suite.",
+   "agents": [
+    {
+     "id": "markets-pedagogue",
+     "issue": ""
+    },
+    {
+     "id": "knowledge-keeper",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-08"
   }
  ],
  "strategies": {
-  "testees": 29,
-  "archivees": 29,
+  "testees": 33,
+  "archivees": 33,
   "candidates": 0,
-  "variantes": 37
+  "variantes": 41
  },
- "prochaine": "Prochaine (cycle 55) : contrôle de nuit n° 4 : lancer controletaches.py chaque jour après Trading maj donnees (tâche cachée, WakeToRun faux), alerte Windows seulement s'il y a une alerte ; la carte Santé du système resterait ainsi à jour"
+ "prochaine": "Prochaine (cycle 58) : contrôle de nuit n° 5 : ranger les copies .avant- de Outil/ dans Outil/sauvegardes/ (déplacer, ne rien supprimer, vérifier qu'aucun script ne les lit)"
 }
