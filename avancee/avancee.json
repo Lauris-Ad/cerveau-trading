@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08 02:09",
+ "maj": "2026-12-08 09:45",
  "cycles": [
   {
    "n": 1,
@@ -1002,6 +1002,36 @@
     }
    ],
    "date": "2026-12-08"
+  },
+  {
+   "n": 58,
+   "axe": "A",
+   "titre": "Rangement des sauvegardes",
+   "dire": "J'ai rangé les 94 vieilles copies de sécurité de l'outil dans un dossier « sauvegardes » classé par date, sans rien effacer ; tout marche comme avant.",
+   "agents": [
+    {
+     "id": "cto",
+     "issue": "rôle tenu par la session PC"
+    }
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "n": 59,
+   "axe": "A",
+   "titre": "Tuile « Prochain funding » et alerte de zone",
+   "dire": "Le dashboard te montre maintenant si le funding BTC est dans sa zone habituelle des 90 derniers jours (en ce moment oui). Pour avoir la bulle Windows automatique toutes les 8 h, il te reste à lancer une fois `OutilInstaller-alerte-funding.ps1` (clic droit, « Exécuter avec PowerShell »).",
+   "agents": [
+    {
+     "id": "cto",
+     "issue": ""
+    },
+    {
+     "id": "markets-bot-dev",
+     "issue": "rôles tenus par la session PC"
+    }
+   ],
+   "date": "2026-12-08"
   }
  ],
  "strategies": {
@@ -1010,5 +1040,5 @@
   "candidates": 0,
   "variantes": 41
  },
- "prochaine": "Prochaine (cycle 58) : contrôle de nuit n° 5 : ranger les copies .avant- de Outil/ dans Outil/sauvegardes/ (déplacer, ne rien supprimer, vérifier qu'aucun script ne les lit)"
+ "prochaine": "Fait (cycle 58, nuit du 08/12) : 94 copies .avant- de Outil/ (3,7 Mo) déplacées dans Outil/sauvegardes/<date>/, rien supprimé, liste dans sauvegardes/INDEX.md ; archivesgamma/niveaux.avant-yahoo.csv laissée en place (lue par collecteurgamma.py) ; tests et dashboard OK"
 }
