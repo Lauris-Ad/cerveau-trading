@@ -950,5 +950,33 @@
 "episode": "e38",
 "q": "Pourquoi le t exigé monte-t-il avec le nombre de variantes ?",
 "r": "Plus on essaie, plus un beau chiffre peut venir du hasard ; on relève donc la barre de 2,0 jusqu'à 3,3."
+},
+{
+"id": "l09-q7",
+"lecon": "09",
+"episode": "e08",
+"q": "Ton stop est à 0,25 % du prix et l'aller-retour coûte 0,30 %. Combien de R perds-tu avant même que le marché bouge ?",
+"r": "1,2 R : 0,30 ÷ 0,25. Avec un stop aussi serré, les frais mangent plus qu'un stop entier."
+},
+{
+"id": "l09-q8",
+"lecon": "09",
+"episode": "e08",
+"q": "Même stop de 0,25 %, mais sur un future à environ 0,02 % l'aller-retour. Combien de R coûte le trade ?",
+"r": "Environ 0,08 R (0,02 ÷ 0,25). Le même setup peut être perdant en crypto au comptant et jouable sur un future."
+},
+{
+"id": "l09-q9",
+"lecon": "09",
+"episode": "e08",
+"q": "Pourquoi l'ouverture US (ORB) a-t-elle échoué sur BTC alors qu'elle gagnait un peu avant les frais ?",
+"r": "Le stop médian faisait environ 0,2 % : le coût de 0,30 % dépassait 1 R. Brut +0,06 % par trade, net −0,24 %."
+},
+{
+"id": "l09-q10",
+"lecon": "09",
+"episode": "e08",
+"q": "Pour réduire le poids des coûts, quelles sont les deux pistes qu'on garde ?",
+"r": "Viser des horizons de plusieurs jours (le coût ne pèse plus que 9 à 27 % du mouvement), ou payer moins cher (ordre limite, future), sans supposer que c'est gagné d'avance."
 }
 ]
