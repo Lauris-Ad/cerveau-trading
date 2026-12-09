@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08 09:45",
+ "maj": "2026-12-09 09:18",
  "cycles": [
   {
    "n": 1,
@@ -1032,13 +1032,115 @@
     }
    ],
    "date": "2026-12-08"
+  },
+  {
+   "n": 60,
+   "axe": "A",
+   "titre": "Sauvegarde quotidienne de tout le travail",
+   "dire": "Chaque nuit à 4 h 30, ton PC range une copie complète de tout ton travail (coffre, dashboard, données, tâches) dans OneDrive, sans ton jeton GitHub. La marche à suivre pour tout remettre sur un PC neuf est dans `Outil\\restaurer_sauvegarde.md`.",
+   "agents": [
+    {
+     "id": "cto",
+     "issue": ""
+    },
+    {
+     "id": "cto-infra",
+     "issue": "rôles tenus par la session PC"
+    }
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "n": 61,
+   "axe": "C",
+   "titre": "Usine, lot 3",
+   "dire": "Trois idées nouvelles testées cette nuit, dont une à la vente. Aucune ne passe. La plus régulière achète les indices quand ils montent sans agitation, mais elle a trop peu de cas pour être prouvée.",
+   "agents": [
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    },
+    {
+     "id": "knowledge-keeper",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "n": 62,
+   "axe": "A",
+   "titre": "Dashboard, grande passe visuelle",
+   "dire": "En ouvrant le dashboard, tu vois d'un coup d'œil, en haut, le prix, le régime, le funding, le gamma, la santé et la dernière sauvegarde, avec de petites courbes. Et la page est prête 4 fois plus vite.",
+   "agents": [
+    {
+     "id": "designer",
+     "issue": ""
+    },
+    {
+     "id": "cto",
+     "issue": "rôles tenus par la session PC"
+    }
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "n": 63,
+   "axe": "A",
+   "titre": "Contrôle de la collecte du jour",
+   "dire": "Toutes tes données sont à jour ce soir, rien n'a manqué aujourd'hui.",
+   "agents": [
+    {
+     "id": "cto",
+     "issue": ""
+    },
+    {
+     "id": "markets-bot-dev",
+     "issue": "rôles tenus par la session PC"
+    }
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "n": 64,
+   "axe": "A",
+   "titre": "Courbes du zéro gamma (Options) et du capital (Paper)",
+   "dire": "Dans l'onglet Options, tu vois maintenant d'un coup d'œil où le SPX et le NDX se placent face à leur zéro gamma sur 5 jours, et d'où vient chaque photo. Dans Paper, chaque stratégie en rodage a sa petite courbe de capital en haut de la page.",
+   "agents": [
+    {
+     "id": "designer",
+     "issue": ""
+    },
+    {
+     "id": "cto",
+     "issue": "rôles tenus par la session PC"
+    }
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "n": 65,
+   "axe": "B",
+   "titre": "Exercices pratiques sur la leçon 09",
+   "dire": "Tu as une fiche de 5 petits exercices pour la leçon 9, à faire directement sur ton dashboard (régime, funding, heure, gamma, paper). Chacun a sa réponse attendue, et 3 questions de quiz t'attendent à la fin.",
+   "agents": [
+    {
+     "id": "markets-pedagogue",
+     "issue": ""
+    },
+    {
+     "id": "knowledge-keeper",
+     "issue": "rôles tenus par la session PC"
+    }
+   ],
+   "date": "2026-12-08"
   }
  ],
  "strategies": {
-  "testees": 33,
-  "archivees": 33,
+  "testees": 36,
+  "archivees": 36,
   "candidates": 0,
-  "variantes": 41
+  "variantes": 44
  },
- "prochaine": "Fait (cycle 58, nuit du 08/12) : 94 copies .avant- de Outil/ (3,7 Mo) déplacées dans Outil/sauvegardes/<date>/, rien supprimé, liste dans sauvegardes/INDEX.md ; archivesgamma/niveaux.avant-yahoo.csv laissée en place (lue par collecteurgamma.py) ; tests et dashboard OK"
+ "prochaine": "Fait (cycle 60, nuit du 09/12) : sauvegarde quotidienne Outil/sauvegarde.py + Sauvegarde.bat, tâche cachée Sauvegarde trading (4 h 30, WakeToRun faux, StartWhenAvailable vrai) ; zip daté dans OneDrive\\Sauvegardes-Trading (coffre entier sans caches, XML des tâches, pip-freeze, MANIFEST sha256 ; jamais le jeton) ; aucune rotation ; restaurersauvegarde.md ; surveillée par controletaches.py (> 48 h = alerte) et affichée sur le dashboard"
 }
