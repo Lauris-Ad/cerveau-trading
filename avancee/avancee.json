@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09 09:18",
+ "maj": "2026-12-11 15:54",
  "cycles": [
   {
    "n": 1,
@@ -1134,6 +1134,144 @@
     }
    ],
    "date": "2026-12-08"
+  },
+  {
+   "n": 66,
+   "axe": "A",
+   "titre": "Contrôle de la sauvegarde, alerte funding, icônes de régime",
+   "dire": "Ta sauvegarde de cette nuit est complète et vérifiée. Sur le dashboard, chaque régime a maintenant sa petite icône, et la tuile funding montre la courbe du mois. Il te reste à lancer une fois `Outil\\Installer-alerte-funding.ps1` (clic droit, « Exécuter avec PowerShell ») pour l'alerte funding.",
+   "agents": [
+    {
+     "id": "cto",
+     "issue": ""
+    },
+    {
+     "id": "designer",
+     "issue": "rôles tenus par la session PC"
+    }
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "n": 67,
+   "axe": "C",
+   "titre": "Pourquoi les quasi-réussites échouent, et quand le gamma sera testable",
+   "dire": "J'ai regardé pourquoi tes trois « presque bonnes » idées échouent. Celle sur les indices ne fait que suivre l'indice. Les deux idées crypto ont un petit vrai plus, mais il vient surtout de quelques jours de novembre 2024. Pour en avoir le cœur net, il faudrait les rejouer telles quelles sur les années 2018 à 2022, et c'est à toi de dire oui. Côté gamma, il n'y a que 7 séances utilisables : le test viendra plutôt vers janvier.",
+   "agents": [
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    },
+    {
+     "id": "markets-gardien-backtest",
+     "issue": "rôles tenus par la session PC"
+    }
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "n": 69,
+   "axe": "C",
+   "titre": "Rejeu 2018-2022 des 2 idées crypto, et photos Yahoo pour H11",
+   "dire": "J'ai rejoué tes deux idées crypto sur 2018-2022, une seule fois, sans rien changer. Celle du fort volume échoue. Celle du MACD 3-10 passe les 4 critères fixés d'avance, mais elle perd en 2018 et en 2022, et une partie de son gain peut venir du fait qu'elle n'achète qu'en tendance. Rien n'est candidat : on en parle ensemble. Côté gamma, les photos Yahoo comptent maintenant pour H11, et sa 1re phase pourrait se faire vers le 28 décembre. L'alerte funding est installée.",
+   "agents": [
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    },
+    {
+     "id": "markets-gardien-backtest",
+     "issue": ""
+    },
+    {
+     "id": "cto",
+     "issue": "rôles tenus par la session PC"
+    }
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "n": 70,
+   "axe": "C",
+   "titre": "MACD 3-10 contre un témoin en tendance, 2018-2022",
+   "dire": "J'ai comparé ton MACD 3-10 à 2 000 séries d'achats au hasard, faits eux aussi seulement quand le prix est au-dessus de la SMA 50. Le MACD fait mieux que la moyenne du hasard (+6,4 % contre +4,9 % par trade), mais pas assez : il bat 81 % des tirages, il en fallait 95 %. Son gain venait surtout du filtre de tendance. Il est archivé, on ne le teste pas hors échantillon.",
+   "agents": [
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    },
+    {
+     "id": "markets-gardien-backtest",
+     "issue": "rôles tenus par la session PC"
+    }
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "n": 71,
+   "axe": "A",
+   "titre": "Vérifications : sauvegarde du 10/12, IDEES, quiz 09 et 09b",
+   "dire": "La sauvegarde de cette nuit n'a pas tourné à 4 h 30 parce que le PC était éteint. Elle s'est faite toute seule au rallumage, à 9 h 08, et elle est bonne : 202 Mo, tous les fichiers vérifiés. Pas d'idée nouvelle, et pas encore de réponses aux quiz 09 et 09b.",
+   "agents": [],
+   "date": "2026-12-10"
+  },
+  {
+   "n": 72,
+   "axe": "B",
+   "titre": "Leçon 43 : le témoin en tendance",
+   "dire": "La leçon 43 est prête. Elle raconte avec l'image d'un pêcheur pourquoi le MACD semblait marcher : c'était surtout le filtre « au-dessus de la SMA 50 ». 6 questions de quiz à la fin.",
+   "agents": [],
+   "date": "2026-12-10"
+  },
+  {
+   "n": 73,
+   "axe": "A",
+   "titre": "Témoin en tendance automatique dans l'usine",
+   "dire": "L'usine compare désormais toute nouvelle idée longue en crypto qui a un filtre de tendance à des achats au hasard faits dans ce même filtre. Rejoué sur le MACD, ce contrôle redonne le même verdict qu'hier. Les anciennes fiches ne sont pas rejouées.",
+   "agents": [],
+   "date": "2026-12-10"
+  },
+  {
+   "n": 74,
+   "axe": "C",
+   "titre": "Accélérer la collecte de données",
+   "dire": "Les cryptos ont maintenant 6 à 9 ans d'historique au lieu de 4, et il y a 6 nouvelles paires. Les 70 % d'entraînement couvrent environ 6 ans, la durée qu'il manquait pour trancher. À savoir : la période de février 2024 à septembre 2025 passe dans les 30 % des prochaines idées. Elle respecte la règle, mais nous l'avons déjà vue à travers les anciennes idées.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "en",
+     "issue": ""
+    },
+    {
+     "id": "ex",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "n": 75,
+   "axe": "A",
+   "titre": "Dashboard Claude design + double lecture OOS",
+   "dire": "L'accueil du dashboard commence maintenant par le prix du BTC en gros, avec l'état du marché de l'heure à côté. Les autres repères sont en dessous, plus discrets. Ça bouge moins, et seulement quand quelque chose change. Côté usine, le futur test hors échantillon donnera deux résultats : celui qui décide (les 30 %) et celui sur les données que personne n'a jamais vues.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "apr",
+     "issue": ""
+    },
+    {
+     "id": "ex",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-11"
   }
  ],
  "strategies": {
