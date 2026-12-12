@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11 15:54",
+ "maj": "2026-12-12 13:37",
  "cycles": [
   {
    "n": 1,
@@ -1272,13 +1272,180 @@
     }
    ],
    "date": "2026-12-11"
+  },
+  {
+   "n": 76,
+   "axe": "C",
+   "titre": "Lot 4 sur l'historique long",
+   "dire": "Sur 6 à 9 ans d'historique et 14 cryptos, l'idée « suivre un mouvement de plus de 25 % en un mois » est passée tout près, avec un vrai avantage sur le hasard, mais elle a perdu jusqu'à 23 % en chemin (20 % maximum permis) et elle est archivée comme les deux autres.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "axe",
+     "issue": ""
+    },
+    {
+     "id": "relance",
+     "issue": ""
+    },
+    {
+     "id": "ex",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "n": 77,
+   "axe": "C",
+   "titre": "Élan 30 jours, achats seulement (après coup)",
+   "dire": "Les achats seuls battent bien le hasard, même le hasard « quand ça monte », mais ils ont perdu jusqu'à 21 % en chemin (20 % maximum), donc l'idée est archivée et je n'ai pas lancé le test hors échantillon.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "axe",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    },
+    {
+     "id": "markets-gardien-backtest",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "n": 78,
+   "axe": "C",
+   "titre": "Données gratuites en plus",
+   "dire": "J'ai ajouté le funding des 13 autres cryptos (sans aucun trou) et l'historique journalier de 10 marchés classiques, dont le S&P 500 depuis 1927 et le VIX depuis 1990 ; les dates de la partie « jamais vue » sont gelées avant tout usage.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "auris",
+     "issue": ""
+    },
+    {
+     "id": "mes",
+     "issue": ""
+    },
+    {
+     "id": "me",
+     "issue": ""
+    },
+    {
+     "id": "markets-data",
+     "issue": "rôle tenu par la session PC"
+    }
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "n": 79,
+   "axe": "C",
+   "titre": "Drawdown portefeuille (information)",
+   "dire": "J'ai ajouté une deuxième mesure de la pire baisse, qui tient compte des cryptos achetées en même temps : pour l'élan en achats, elle monte à 30 % au lieu de 21 %, donc l'idée était encore plus dure à tenir que prévu ; cette mesure informe seulement, elle ne change aucune règle.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "n": 80,
+   "axe": "C",
+   "titre": "Lot 5 : funding de chaque crypto et retour du calme sur le VIX",
+   "dire": "J'ai testé deux idées nouvelles avec les données ajoutées ce matin : parier contre un funding extrême perd (surtout en vente), et acheter quand la peur sur les actions retombe gagne mais pas mieux que le hasard ; les deux sont archivées, toujours aucune candidate.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    },
+    {
+     "id": "markets-gardien-backtest",
+     "issue": ""
+    },
+    {
+     "id": "skill",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "n": 81,
+   "axe": "A",
+   "titre": "Dashboard : Stratégies et Paper trading",
+   "dire": "L'onglet Stratégies montre maintenant d'abord où en est l'échelle (0 candidate, seuil t 3,3) et l'idée qui est passée le plus près (élan 30 j en achats, il ne lui manque que le drawdown) ; l'onglet Paper montre d'abord tes 3 courbes de rodage ensemble et combien de signaux ont été manqués quand le PC était éteint.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "design",
+     "issue": ""
+    },
+    {
+     "id": "frontend-design",
+     "issue": ""
+    },
+    {
+     "id": "motion-principes-web",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "n": 82,
+   "axe": "B",
+   "titre": "Point d'étape 78-82 et leçon 44",
+   "dire": "La leçon 44 t'attend dans Obsidian. Elle explique, avec nos vrais chiffres, pourquoi une idée qui gagne 12 % par trade est refusée à cause d'une baisse de 21 % en chemin. Le quiz est à remplir quand tu veux.",
+   "agents": [
+    {
+     "id": "markets-head",
+     "issue": "point d'étape"
+    },
+    {
+     "id": "markets-pedagogue",
+     "issue": "leçon"
+    },
+    {
+     "id": "chef",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-12"
   }
  ],
  "strategies": {
-  "testees": 36,
-  "archivees": 36,
+  "testees": 42,
+  "archivees": 42,
   "candidates": 0,
-  "variantes": 44
+  "variantes": 50
  },
  "prochaine": "Fait (cycle 60, nuit du 09/12) : sauvegarde quotidienne Outil/sauvegarde.py + Sauvegarde.bat, tâche cachée Sauvegarde trading (4 h 30, WakeToRun faux, StartWhenAvailable vrai) ; zip daté dans OneDrive\\Sauvegardes-Trading (coffre entier sans caches, XML des tâches, pip-freeze, MANIFEST sha256 ; jamais le jeton) ; aucune rotation ; restaurersauvegarde.md ; surveillée par controletaches.py (> 48 h = alerte) et affichée sur le dashboard"
 }
