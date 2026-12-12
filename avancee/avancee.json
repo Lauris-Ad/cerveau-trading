@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12 13:37",
+ "maj": "2026-12-12 15:06",
  "cycles": [
   {
    "n": 1,
@@ -1439,13 +1439,76 @@
     }
    ],
    "date": "2026-12-12"
+  },
+  {
+   "n": 83,
+   "axe": "C",
+   "titre": "Contrôle pire baisse portefeuille + coupe 70 % figée",
+   "dire": "Comme tu l'as choisi, une idée devra maintenant garder une pire baisse « portefeuille » de 30 % au plus pour avancer, sans toucher à CRITERES, et la limite des 70 % est figée pour qu'une même fiche donne exactement les mêmes trades quel que soit le jour (le week-end retrouve bien ses 4 047 trades).",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "n": 84,
+   "axe": "C",
+   "titre": "Lot 6 : idées publiées, historique long multi-marchés",
+   "dire": "J'ai testé les deux idées les plus connues des articles de recherche (élan de 12 mois et moyenne de 10 mois) sur 27 ans de 6 ETF : elles gagnent un peu chaque mois et baissent 3 fois moins qu'un portefeuille gardé, mais ne font pas mieux qu'un mois pris au hasard et rapportent moins que de tout garder, donc elles sont archivées.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "teste",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    },
+    {
+     "id": "markets-gardien-backtest",
+     "issue": ""
+    },
+    {
+     "id": "skill",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "n": 85,
+   "axe": "A",
+   "titre": "Le paper trading lit les fiches de l'usine (tâche 71)",
+   "dire": "Le jour où une idée de l'usine passe tout, le paper trading pourra la suivre tout de suite avec exactement les mêmes règles que le backtest : je l'ai vérifié sur 415 trades rejoués bougie par bougie, tous identiques.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-paper",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-12"
   }
  ],
  "strategies": {
-  "testees": 42,
-  "archivees": 42,
+  "testees": 44,
+  "archivees": 44,
   "candidates": 0,
-  "variantes": 50
+  "variantes": 52
  },
  "prochaine": "Fait (cycle 60, nuit du 09/12) : sauvegarde quotidienne Outil/sauvegarde.py + Sauvegarde.bat, tâche cachée Sauvegarde trading (4 h 30, WakeToRun faux, StartWhenAvailable vrai) ; zip daté dans OneDrive\\Sauvegardes-Trading (coffre entier sans caches, XML des tâches, pip-freeze, MANIFEST sha256 ; jamais le jeton) ; aucune rotation ; restaurersauvegarde.md ; surveillée par controletaches.py (> 48 h = alerte) et affichée sur le dashboard"
 }
