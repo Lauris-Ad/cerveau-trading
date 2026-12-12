@@ -58,7 +58,7 @@ L'analogie : 14 cryptos, c'est comme 14 randonneurs **encordés**. Quand l'un gl
 - Une idée se juge sur **le gain ET le chemin**. Un gros gain moyen ne rattrape pas un drawdown trop profond.
 - La règle des 20 % est fixée **avant** de voir les résultats. On ne la bouge pas pour une idée qui « passe presque ».
 - Plusieurs positions sur des actifs liés (cryptos entre elles) font un risque **plus gros** que la somme des trades pris un par un.
-- Le drawdown portefeuille est pour l'instant une **information** : il ne décide rien. Seul Lauris peut décider de l'écrire un jour dans CRITERES.md.
+- Depuis le 12/12/2026 (cycle 83, décision de Lauris), le drawdown portefeuille est un **contrôle en plus**, comme le témoin : 30 % au maximum pour aller vers le hors échantillon. CRITERES.md, lui, n'a pas changé.
 
 ## ✅ Ce qu'il faut retenir
 - Drawdown = la plus grosse chute depuis un sommet, en chemin.

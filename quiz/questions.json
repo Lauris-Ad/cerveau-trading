@@ -978,5 +978,152 @@
 "episode": "e08",
 "q": "Pour réduire le poids des coûts, quelles sont les deux pistes qu'on garde ?",
 "r": "Viser des horizons de plusieurs jours (le coût ne pèse plus que 9 à 27 % du mouvement), ou payer moins cher (ordre limite, future), sans supposer que c'est gagné d'avance."
+},
+{
+"id": "l41-q1",
+"lecon": "41",
+"episode": "e41",
+"q": "Un cône annonce une bande 90 %. Sur 100 jours, le prix en sort 25 fois. Le cône est-il juste ?",
+"r": "Non : il devrait en sortir environ 10 fois. Il est trop sûr de lui (bandes trop étroites)."
+},
+{
+"id": "l41-q2",
+"lecon": "41",
+"episode": "e41",
+"q": "Pourquoi un cône immense est-il toujours juste ?",
+"r": "Parce qu'il contient presque tous les prix possibles : juste, mais inutile (pas précis)."
+},
+{
+"id": "l41-q3",
+"lecon": "41",
+"episode": "e41",
+"q": "Le cône d'analogues du NDX fait 49,6 % dans sa bande 50 %, le cône témoin 49,1 %, avec la même largeur. Conclusion ?",
+"r": "Les analogues n'ajoutent rien : le cône fait de tout le passé est aussi juste et aussi précis."
+},
+{
+"id": "l41-q4",
+"lecon": "41",
+"episode": "e41",
+"q": "Une règle gagne 56 % de ses trades mais perd de l'argent. Comment ?",
+"r": "Petits gains (objectif proche), grosses pertes (stop loin), et les frais par-dessus."
+},
+{
+"id": "l41-q5",
+"lecon": "41",
+"episode": "e41",
+"q": "Quelle règle de CRITERES joue le rôle de la « période de contrôle finale » ?",
+"r": "Les 30 % hors échantillon, utilisés une seule fois et jamais pour décider avant."
+},
+{
+"id": "l42-q1",
+"lecon": "42",
+"episode": "e42",
+"q": "Pourquoi 100 personnes qui lancent une pièce 10 fois ne prouvent rien, même si l'une fait 9 « face » ?",
+"r": "Avec autant d'essais, il est probable qu'au moins une ait de la chance : elle n'a aucun don."
+},
+{
+"id": "l42-q2",
+"lecon": "42",
+"episode": "e42",
+"q": "Que mesure la statistique t, en une phrase ?",
+"r": "Le gain moyen par trade comparé à son bruit, en tenant compte du nombre de trades."
+},
+{
+"id": "l42-q3",
+"lecon": "42",
+"episode": "e42",
+"q": "Avec 41 idées nulles et un seuil t = 2,0, quelle chance qu'au moins une ait l'air de marcher ?",
+"r": "Environ 61 %, plus d'une chance sur deux."
+},
+{
+"id": "l42-q4",
+"lecon": "42",
+"episode": "e42",
+"q": "Pourquoi le compteur de variantes ne redescend-il jamais ?",
+"r": "Oublier un essai raté reviendrait à cacher un ticket de loterie perdant : le seuil serait faussé."
+},
+{
+"id": "l42-q5",
+"lecon": "42",
+"episode": "e42",
+"q": "Tu changes le stop d'une idée archivée pour qu'elle passe. Que dit notre règle ?",
+"r": "C'est une nouvelle variante : elle compte au registre, fait monter le seuil, et reste suspecte car choisie après coup."
+},
+{
+"id": "l43-q1",
+"lecon": "43",
+"episode": "e43",
+"q": "Dans l'image du pêcheur, que représentent le lieu et la saison, l'appât, et les autres pêcheurs ?",
+"r": "Le filtre de tendance, le signal, et le témoin en tendance (achats au hasard avec le même filtre)."
+},
+{
+"id": "l43-q2",
+"lecon": "43",
+"episode": "e43",
+"q": "Le MACD passe le rejeu 2018-2022 avec t 3,34. Pourquoi ce n'était pas suffisant ?",
+"r": "Il était comparé au marché entier ; contre des achats au hasard pendant les mêmes hausses, il ne bat que 81,5 % des tirages."
+},
+{
+"id": "l43-q3",
+"lecon": "43",
+"episode": "e43",
+"q": "« 5 trades font 74 % du gain » : pourquoi est-ce un signal d'alerte ?",
+"r": "Le résultat tient à quelques grosses hausses ; sans elles, il n'y a presque plus rien (t 0,92)."
+},
+{
+"id": "l43-q4",
+"lecon": "43",
+"episode": "e43",
+"q": "Le filtre SMA 50 seul donne +4,9 % par trade, le MACD +6,4 %. Quelle part revient au signal ?",
+"r": "Seulement l'écart, environ 1,5 % par trade, et le hasard l'atteint souvent."
+},
+{
+"id": "l43-q5",
+"lecon": "43",
+"episode": "e43",
+"q": "Une idée prend tous les jours où son filtre est vrai. Quel témoin tranche pour elle ?",
+"r": "Le témoin classique : le témoin en tendance la compare à elle-même (≈ 50e percentile par construction)."
+},
+{
+"id": "l44-q1",
+"lecon": "44",
+"episode": "e44",
+"q": "Dans l'image de la randonnée, que représentent le sommet et le ravin ?",
+"r": "Le sommet est le gain final ; le ravin est le drawdown, la pire baisse en chemin."
+},
+{
+"id": "l44-q2",
+"lecon": "44",
+"episode": "e44",
+"q": "Tu as 1 000 € et tu perds 30 %. Combien reste-t-il, et de combien remonter ?",
+"r": "700 € ; il faut +43 % pour revenir à 1 000 €."
+},
+{
+"id": "l44-q3",
+"lecon": "44",
+"episode": "e44",
+"q": "L'élan 30 j en achats réussit 8 conditions sur 9. Pourquoi est-il archivé ?",
+"r": "Sa pire baisse (21,1 %) dépasse la limite de 20 % fixée avant les résultats."
+},
+{
+"id": "l44-q4",
+"lecon": "44",
+"episode": "e44",
+"q": "Pourquoi est-il dangereux d'élargir la limite de 20 % pour une idée à 21,1 % ?",
+"r": "La règle ne voudrait plus rien dire : on l'ajusterait à chaque idée qui passe presque, comme un choix après coup."
+},
+{
+"id": "l44-q5",
+"lecon": "44",
+"episode": "e44",
+"q": "Pourquoi le drawdown portefeuille de l'élan (29,9 %) dépasse-t-il celui de CRITERES (21,1 %) ?",
+"r": "Plusieurs cryptos sont tenues en même temps et chutent ensemble, comme des randonneurs encordés."
+},
+{
+"id": "l44-q6",
+"lecon": "44",
+"episode": "e44",
+"q": "Quel contrôle en plus as-tu décidé le 12/12 ?",
+"r": "La pire baisse en portefeuille doit rester à 30 % au plus pour aller vers le hors échantillon (CRITERES inchangé)."
 }
 ]
