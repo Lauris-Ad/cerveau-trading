@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12 15:06",
+ "maj": "2026-12-14 14:19",
  "cycles": [
   {
    "n": 1,
@@ -1502,13 +1502,143 @@
     }
    ],
    "date": "2026-12-12"
+  },
+  {
+   "n": 86,
+   "axe": "C",
+   "titre": "Trades comptés au changement de position",
+   "dire": "Désormais, une nouvelle idée qui reste achetée plusieurs mois de suite compte un seul trade et ne paie les frais qu'une fois, comme dans les articles, et les idées déjà testées gardent exactement leurs résultats.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-gardien-backtest",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "n": 87,
+   "axe": "C",
+   "titre": "Point d'étape 83-87 et note témoin (cas « toujours dedans »)",
+   "dire": "Pour une idée qui reste achetée chaque fois que son filtre est vrai, c'est maintenant le témoin au hasard classique qui décide, parce que l'autre témoin la comparait à elle-même.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "continue",
+     "issue": ""
+    },
+    {
+     "id": "markets-head",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "n": 88,
+   "axe": "C",
+   "titre": "Lot 7 : élan en coupe (cryptos) et tour du mois (ETF)",
+   "dire": "Acheter chaque semaine les 5 cryptos qui ont le plus monté sur 3 semaines est l'idée la plus solide testée jusqu'ici (elle bat le hasard nettement), mais elle reste archivée parce qu'elle peut perdre 37 % d'un coup en portefeuille et que son gain a beaucoup fondu sur la 2e moitié ; le tour du mois, lui, ne survit pas aux frais.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    },
+    {
+     "id": "markets-gardien-backtest",
+     "issue": ""
+    },
+    {
+     "id": "skill",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "n": 89,
+   "axe": "A",
+   "titre": "Santé des tâches et sauvegarde vérifiée",
+   "dire": "Toutes les tâches tournent, la sauvegarde de ce matin est intacte (1 874 fichiers vérifiés) et aucune nouvelle erreur n'est apparue depuis hier.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-gardien",
+     "issue": "rôle tenu par la session PC"
+    }
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "n": 90,
+   "axe": "C",
+   "titre": "Élan en coupe, risque géré (après coup)",
+   "dire": "En réduisant la taille quand la stratégie s'agite, l'élan en coupe ne baisse plus qu'au pire de 16 % au lieu de 37 % et bat toujours le hasard, mais il reste archivé parce que le drawdown de CRITERES, qui compte les trades un par un, donne 59 %.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "continue",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    },
+    {
+     "id": "markets-gardien-backtest",
+     "issue": ""
+    },
+    {
+     "id": "skill",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "n": 91,
+   "axe": "C",
+   "titre": "CRITERES v2 : pire baisse sur le portefeuille",
+   "dire": "Pour les idées nouvelles qui tiennent plusieurs cryptos en même temps, la pire baisse de 20 % se mesure maintenant sur le portefeuille entier au lieu de trade par trade ; les idées déjà testées restent archivées comme avant.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "continue",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-12"
   }
  ],
  "strategies": {
-  "testees": 44,
-  "archivees": 44,
+  "testees": 47,
+  "archivees": 47,
   "candidates": 0,
-  "variantes": 52
+  "variantes": 55
  },
  "prochaine": "Fait (cycle 60, nuit du 09/12) : sauvegarde quotidienne Outil/sauvegarde.py + Sauvegarde.bat, tâche cachée Sauvegarde trading (4 h 30, WakeToRun faux, StartWhenAvailable vrai) ; zip daté dans OneDrive\\Sauvegardes-Trading (coffre entier sans caches, XML des tâches, pip-freeze, MANIFEST sha256 ; jamais le jeton) ; aucune rotation ; restaurersauvegarde.md ; surveillée par controletaches.py (> 48 h = alerte) et affichée sur le dashboard"
 }
