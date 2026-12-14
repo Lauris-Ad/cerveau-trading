@@ -1125,5 +1125,61 @@
 "episode": "e44",
 "q": "Quel contrôle en plus as-tu décidé le 12/12 ?",
 "r": "La pire baisse en portefeuille doit rester à 30 % au plus pour aller vers le hors échantillon (CRITERES inchangé)."
+},
+{
+"id": "l45-q1",
+"lecon": "45",
+"episode": "e45",
+"q": "Avec l'image des 14 tiroirs, quelle est la différence entre la mesure v1 et la mesure v2 ?",
+"r": "La v1 fait comme si toute la caisse était dans un seul tiroir à chaque trade ; la v2 regarde la vraie caisse, chaque tiroir valant 1/14."
+},
+{
+"id": "l45-q2",
+"lecon": "45",
+"episode": "e45",
+"q": "10 marchés perdent 8 % chacun, l'un après l'autre. Pourquoi la v1 donne ≈ 58 % et le portefeuille ≈ 8 % ?",
+"r": "La v1 enchaîne les pertes avec toute la mise ; en portefeuille chaque perte ne touche qu'une petite case."
+},
+{
+"id": "l45-q3",
+"lecon": "45",
+"episode": "e45",
+"q": "Cycle 79 : pourquoi l'élan 30 j achats fait 29,9 % en portefeuille contre 21,1 % en v1 ?",
+"r": "Plusieurs cryptos tenues en même temps chutent ensemble : la caisse entière plonge."
+},
+{
+"id": "l45-q4",
+"lecon": "45",
+"episode": "e45",
+"q": "Cycle 90 : pourquoi 58,9 % en v1 mais 15,8 % en portefeuille ?",
+"r": "Les positions se chevauchent : la v1 additionne des pertes qui ne touchaient chacune qu'une part de la caisse."
+},
+{
+"id": "l45-q5",
+"lecon": "45",
+"episode": "e45",
+"q": "Pourquoi ne repêche-t-on pas l'élan en coupe risque géré avec la v2 ?",
+"r": "La règle a été changée après avoir vu ses résultats : ce serait déplacer les cages après le tir."
+},
+{
+"id": "l45-q6",
+"lecon": "45",
+"episode": "e45",
+"q": "Que montrent les deux échecs du cycle 92 en v2 ?",
+"r": "La v2 n'est pas plus gentille : elle mesure plus juste, c'est tout (43,9 % et 35,1 %)."
+},
+{
+"id": "l45-q7",
+"lecon": "45",
+"episode": "e45",
+"q": "Où est écrite la version de CRITERES qui a jugé chaque idée ?",
+"r": "Dans le registre (champ criteres_version) : chaque idée garde la règle qui l'a jugée."
+},
+{
+"id": "l45-q8",
+"lecon": "45",
+"episode": "e45",
+"q": "Idée nouvelle sur 3 cryptos : 18 % en portefeuille, 26 % trade par trade. Laquelle décide en v2, passe-t-elle ?",
+"r": "La mesure portefeuille décide : 18 % ≤ 20 %, elle passe cette ligne."
 }
 ]

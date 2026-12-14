@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14 14:19",
+ "maj": "2026-12-14 15:50",
  "cycles": [
   {
    "n": 1,
@@ -1632,13 +1632,80 @@
     }
    ],
    "date": "2026-12-12"
+  },
+  {
+   "n": 92,
+   "axe": "C",
+   "titre": "Lot 8 : portage en coupe et basse volatilité en coupe (CRITERES v2)",
+   "dire": "Les deux nouvelles idées (acheter les cryptos au funding bas et vendre celles au funding haut ; acheter les 5 cryptos les plus calmes) ne battent pas le hasard et baissent trop en portefeuille, donc elles sont archivées ; il y a toujours 0 candidate sur 49 idées.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    },
+    {
+     "id": "markets-gardien-backtest",
+     "issue": ""
+    },
+    {
+     "id": "skill",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-14"
+  },
+  {
+   "n": 93,
+   "axe": "A",
+   "titre": "Dashboard : carte « Progrès du registre »",
+   "dire": "Dans l'onglet Stratégies, une nouvelle carte montre chaque lot d'idées testé depuis le 13/11 : 5 lots sur 25 ont dépassé la barre du t, mais aucun n'a passé tous les autres critères.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-dashboard",
+     "issue": "rôle tenu par la session PC"
+    },
+    {
+     "id": "guides",
+     "issue": ""
+    },
+    {
+     "id": "motion-principes-web",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-14"
+  },
+  {
+   "n": 94,
+   "axe": "B",
+   "titre": "Leçon 45 : CRITERES v2",
+   "dire": "La leçon 45 explique avec l'image des tiroirs de la caisse pourquoi la pire baisse se mesure maintenant sur le portefeuille entier, et pourquoi les anciennes idées ne sont pas repêchées ; le quiz de 8 questions t'attend.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-professeur",
+     "issue": "rôle tenu par la session PC"
+    }
+   ],
+   "date": "2026-12-14"
   }
  ],
  "strategies": {
-  "testees": 47,
-  "archivees": 47,
+  "testees": 49,
+  "archivees": 49,
   "candidates": 0,
-  "variantes": 55
+  "variantes": 57
  },
  "prochaine": "Fait (cycle 60, nuit du 09/12) : sauvegarde quotidienne Outil/sauvegarde.py + Sauvegarde.bat, tâche cachée Sauvegarde trading (4 h 30, WakeToRun faux, StartWhenAvailable vrai) ; zip daté dans OneDrive\\Sauvegardes-Trading (coffre entier sans caches, XML des tâches, pip-freeze, MANIFEST sha256 ; jamais le jeton) ; aucune rotation ; restaurersauvegarde.md ; surveillée par controletaches.py (> 48 h = alerte) et affichée sur le dashboard"
 }
