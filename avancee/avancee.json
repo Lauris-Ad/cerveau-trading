@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15 13:46",
+ "maj": "2026-12-15 17:31",
  "cycles": [
   {
    "n": 1,
@@ -1820,13 +1820,97 @@
     }
    ],
    "date": "2026-12-15"
+  },
+  {
+   "n": 100,
+   "axe": "C",
+   "titre": "Criblage de masse 1 (2 952 essais, seuil corrigé)",
+   "dire": "J'ai testé 2 952 combinaisons en 4 minutes ; le hasard seul en aurait fait passer 49, donc j'ai relevé la barre, et il reste 17 survivants confirmés dont 5 deviennent des fiches pour l'usine.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": "rôle tenu par la session PC"
+    }
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "n": 101,
+   "axe": "C",
+   "titre": "Les 5 fiches du criblage 1 dans l'usine (pré-enregistrement)",
+   "dire": "Une idée du criblage passe enfin tous nos contrôles sur les 70 % : acheter les cryptos le vendredi quand elles sont au-dessus de leur moyenne 200. Je me suis arrêté avant le hors échantillon : c'est toi qui décides.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": "rôle tenu par la session PC"
+    }
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "n": 102,
+   "axe": "C",
+   "titre": "Hors échantillon de l'idée « vendredi 4h » (pré-enregistrement)",
+   "dire": "L'idée du vendredi a échoué au hors échantillon : presque zéro gain sur les deux dernières années et une perte sur la partie jamais vue ; elle est archivée, et le hors échantillon a fait son travail.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": "rôle tenu par la session PC"
+    }
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "n": 104,
+   "axe": "C",
+   "titre": "Hors échantillon du « rebond après −15 % en 3 barres 4h » (pré-enregistrement)",
+   "dire": "Le rebond après −15 % a gagné sur les 30 % jamais utilisés, mais avec seulement 28 trades, presque tous pendant le krach de février 2025 : la règle demande 30 trades, donc elle est archivée.",
+   "agents": [],
+   "date": "2026-12-15"
+  },
+  {
+   "n": 105,
+   "axe": "A",
+   "titre": "Le rebond après −15 % en observation (paper, rodage)",
+   "dire": "Le rebond après une chute de 15 % est maintenant suivi en paper trading sur les 14 cryptos, en observation seulement : il ne comptera jamais, et il peut rester des semaines sans trade.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "session",
+     "issue": ""
+    },
+    {
+     "id": "contr",
+     "issue": ""
+    },
+    {
+     "id": "dashboard",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-15"
   }
  ],
  "strategies": {
-  "testees": 51,
-  "archivees": 51,
+  "testees": 61,
+  "archivees": 61,
   "candidates": 0,
-  "variantes": 59
+  "variantes": 69
  },
  "prochaine": "Fait (cycle 60, nuit du 09/12) : sauvegarde quotidienne Outil/sauvegarde.py + Sauvegarde.bat, tâche cachée Sauvegarde trading (4 h 30, WakeToRun faux, StartWhenAvailable vrai) ; zip daté dans OneDrive\\Sauvegardes-Trading (coffre entier sans caches, XML des tâches, pip-freeze, MANIFEST sha256 ; jamais le jeton) ; aucune rotation ; restaurersauvegarde.md ; surveillée par controletaches.py (> 48 h = alerte) et affichée sur le dashboard"
 }
