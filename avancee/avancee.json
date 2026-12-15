@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14 15:50",
+ "maj": "2026-12-15 13:46",
  "cycles": [
   {
    "n": 1,
@@ -1699,13 +1699,134 @@
     }
    ],
    "date": "2026-12-14"
+  },
+  {
+   "n": 95,
+   "axe": "A",
+   "titre": "Paper trading diversifié en observation",
+   "dire": "Le paper trading suit maintenant 31 couples idée × crypto au lieu de 3 : les 2 idées d'élan tournent en observation sur 14 cryptos, rejouées à l'identique du backtest, et ne compteront jamais pour une candidature.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "session",
+     "issue": ""
+    },
+    {
+     "id": "contr",
+     "issue": ""
+    },
+    {
+     "id": "dashboard",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "n": 96,
+   "axe": "B",
+   "titre": "Leçon 46 : le NQ en partant de zéro",
+   "dire": "La leçon 46 t'explique le NQ et le MNQ à partir de zéro : ce que vaut un point, pourquoi la marge n'est pas ton risque, et pourquoi on apprend en micro. Le quiz de 8 questions t'attend.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-professeur",
+     "issue": "rôle tenu par la session PC"
+    },
+    {
+     "id": "veille",
+     "issue": ""
+    },
+    {
+     "id": "notes",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "n": 97,
+   "axe": "A",
+   "titre": "Simulateur prop firm",
+   "dire": "Le simulateur montre qu'un trader sans avantage passe 1 évaluation sur 4 ou 5 et touche un retrait 1 fois sur 6 à 8, juste assez pour rembourser ses évaluations : la promesse « 3 comptes sur 6 » demande un vrai avantage, qu'aucune de nos idées NQ n'a encore montré.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "session",
+     "issue": ""
+    },
+    {
+     "id": "tests",
+     "issue": ""
+    },
+    {
+     "id": "lectures",
+     "issue": ""
+    },
+    {
+     "id": "sans",
+     "issue": ""
+    },
+    {
+     "id": "lecture",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "n": 98,
+   "axe": "A",
+   "titre": "Dashboard : carte « Grille de couverture »",
+   "dire": "Dans l'onglet Stratégies, une grille montre ce qu'on a testé par famille et par marché : 27 cases sur 42 sont encore vides, et presque tout s'est joué sur l'élan des cryptos.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-dashboard",
+     "issue": "rôle tenu par la session PC"
+    },
+    {
+     "id": "skills",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "n": 99,
+   "axe": "C",
+   "titre": "Lot 9 : écart BTC/ETH en paire et double élan sur 6 ETF (pré-enregistrement)",
+   "dire": "Les deux idées du lot 9 (paire BTC/ETH et rotation entre 6 ETF) ont échoué au backtest ; la grille compte maintenant 26 cases vides sur 42, et la prochaine piste est un vrai marché NQ dans l'usine.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": "rôle tenu par la session PC"
+    }
+   ],
+   "date": "2026-12-15"
   }
  ],
  "strategies": {
-  "testees": 49,
-  "archivees": 49,
+  "testees": 51,
+  "archivees": 51,
   "candidates": 0,
-  "variantes": 57
+  "variantes": 59
  },
  "prochaine": "Fait (cycle 60, nuit du 09/12) : sauvegarde quotidienne Outil/sauvegarde.py + Sauvegarde.bat, tâche cachée Sauvegarde trading (4 h 30, WakeToRun faux, StartWhenAvailable vrai) ; zip daté dans OneDrive\\Sauvegardes-Trading (coffre entier sans caches, XML des tâches, pip-freeze, MANIFEST sha256 ; jamais le jeton) ; aucune rotation ; restaurersauvegarde.md ; surveillée par controletaches.py (> 48 h = alerte) et affichée sur le dashboard"
 }

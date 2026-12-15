@@ -1181,5 +1181,61 @@
 "episode": "e45",
 "q": "Idée nouvelle sur 3 cryptos : 18 % en portefeuille, 26 % trade par trade. Laquelle décide en v2, passe-t-elle ?",
 "r": "La mesure portefeuille décide : 18 % ≤ 20 %, elle passe cette ligne."
+},
+{
+"id": "l46-q1",
+"lecon": "46",
+"episode": "e46",
+"q": "Qu'est-ce qu'un contrat à terme, avec l'image du fermier ?",
+"r": "Un accord standard aujourd'hui sur le prix d'une livraison future ; le NQ le fait sur le Nasdaq-100, réglé en argent."
+},
+{
+"id": "l46-q2",
+"lecon": "46",
+"episode": "e46",
+"q": "Le NQ monte de 37,5 points : gain sur 1 NQ, 1 MNQ, et combien de ticks ?",
+"r": "750 $ sur 1 NQ, 75 $ sur 1 MNQ, 150 ticks."
+},
+{
+"id": "l46-q3",
+"lecon": "46",
+"episode": "e46",
+"q": "Pourquoi une marge de 1 000 $ n'est pas ton risque, et combien perd 1 NQ si l'indice (26 400) baisse de 1 % ?",
+"r": "La marge est une garantie ; le risque est le contrat entier : ≈ 264 points × 20 $ ≈ 5 280 $."
+},
+{
+"id": "l46-q4",
+"lecon": "46",
+"episode": "e46",
+"q": "Que veut dire NQH27 et quand se termine-t-il ?",
+"r": "NQ échéance mars 2027 ; en principe le 3e vendredi de mars 2027."
+},
+{
+"id": "l46-q5",
+"lecon": "46",
+"episode": "e46",
+"q": "Qu'est-ce que le roll ?",
+"r": "Le passage au contrat suivant environ une semaine avant l'échéance ; le graphique continu peut sauter car les deux contrats n'ont pas le même prix."
+},
+{
+"id": "l46-q6",
+"lecon": "46",
+"episode": "e46",
+"q": "Risque 150 $, stop 25 points : combien de MNQ et de NQ ?",
+"r": "150 ÷ (25 × 2) = 3 MNQ ; 150 ÷ (25 × 20) = 0,3 → 0 NQ (impossible)."
+},
+{
+"id": "l46-q7",
+"lecon": "46",
+"episode": "e46",
+"q": "2,50 $ de coûts par trade sur MNQ : part du risque avec un stop de 10 puis 40 points ?",
+"r": "12,5 % (sur 20 $) puis ≈ 3 % (sur 80 $) : plus le stop est petit, plus les coûts pèsent."
+},
+{
+"id": "l46-q8",
+"lecon": "46",
+"episode": "e46",
+"q": "Pourquoi les prop firms aiment le NQ, et pourquoi le taux de base reste vrai ?",
+"r": "Contrat standard, liquide, ouvert presque 23 h/24 ; mais la grande majorité des day traders perdent quand même."
 }
 ]
