@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15 17:31",
+ "maj": "2026-12-16 10:58",
  "cycles": [
   {
    "n": 1,
@@ -1904,6 +1904,55 @@
     }
    ],
    "date": "2026-12-15"
+  },
+  {
+   "n": 106,
+   "axe": "C",
+   "titre": "Criblage 3 : témoin en tendance dans la mesure, pire baisse dès la découverte (BACKLOG 113)",
+   "dire": "Le criblage 3 compare chaque idée au hasard pris dans les mêmes phases de marché : plus aucun faux gagnant, mais aussi aucune idée qui passe ; rien ne part dans l'usine.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": "rôle tenu par la session PC"
+    }
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "n": 107,
+   "axe": "A",
+   "titre": "Contrôle des suivis paper (erreurs, manqués, glissement)",
+   "dire": "Les 45 suivis paper tournent sans erreur et le glissement est négligeable ; le seul problème est que le PC dort souvent à l'ouverture US, et 62 % des signaux de l'ORB ont été manqués pour ça.",
+   "agents": [],
+   "date": "2026-12-16"
+  },
+  {
+   "n": 108,
+   "axe": "C",
+   "titre": "Historique NQ/ES 1 h plus long : faisabilité (BACKLOG 105)",
+   "dire": "Il n'existe pas de futur NQ en 1 h gratuit sur plus de 2 ans ; la meilleure piste est le CFD Nasdaq 100 de Dukascopy (≈ 14 ans), à condition que tu valides ses conditions avant que je télécharge.",
+   "agents": [],
+   "date": "2026-12-16"
+  },
+  {
+   "n": 109,
+   "axe": "A",
+   "titre": "controletaches.py : fausses alertes en moins (BACKLOG 90)",
+   "dire": "Le contrôle quotidien ne t'alertera plus pour de vieilles pannes déjà réparées ni pour le mot « erreurs : 0 » de la sauvegarde.",
+   "agents": [],
+   "date": "2026-12-16"
+  },
+  {
+   "n": 110,
+   "axe": "A",
+   "titre": "Rapports de l'usine : sans les 5 meilleurs et acheter-garder (BACKLOG 67) ; étiquettes des criblages",
+   "dire": "Les prochains rapports de l'usine diront aussi ce que donne l'idée sans ses 5 meilleurs trades et si elle fait mieux que simplement acheter et garder.",
+   "agents": [],
+   "date": "2026-12-16"
   }
  ],
  "strategies": {
