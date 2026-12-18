@@ -1,0 +1,147 @@
+<!-- Barres d'onglets du Laurisverse : pastille qui glisse, s'attrape au doigt avec élan, onglet survolé allumé,
+     barre du téléphone repliée quand on fait défiler vite. Repris du composant BottomNav envoyé par Lauris le 18/12
+     (même direction que Croq PR 35 : élan × 0,099 s, pastille tenue ×1,035, seuils 1050 / 80 px/s), sans bibliothèque.
+     S'ajoute à la fin de la page, après organigramme.html (qui ajoute ses boutons « Organigramme » et « Équipe »). -->
+<style>
+  [data-pastille] { isolation: isolate; }
+  .choix[data-pastille] { position: relative; }
+  [data-pastille] > .pastille { position: absolute; left: 0; top: 0; z-index: -1; pointer-events: none;
+    border-radius: 9px; background: rgba(255, 181, 71, .14); box-shadow: inset 0 0 0 1px rgba(255, 181, 71, .55);
+    translate: var(--px, 0px) var(--py, 0px); opacity: 0; transition: opacity 160ms cubic-bezier(.2, 0, 0, 1); }
+  [data-pastille] > .pastille::after { content: ""; position: absolute; left: 50%; top: 3px; width: 16px; height: 2px;
+    margin-left: -8px; border-radius: 2px; background: var(--accent, #ffb547); box-shadow: 0 0 8px var(--accent, #ffb547); opacity: .9; }
+  [data-pastille] > .pastille > i { position: absolute; inset: 0; border-radius: inherit; transition: scale 160ms cubic-bezier(.2, 0, 0, 1); }
+  [data-pastille] > .pastille[data-vue] { opacity: 1; }
+  [data-pastille] > .pastille[data-tenue] > i { scale: 1.035; box-shadow: inset 0 0 0 1px rgba(255, 181, 71, .8), 0 6px 18px rgba(255, 181, 71, .18); }
+  @media (prefers-reduced-motion: no-preference) {
+    [data-pastille][data-pret] > .pastille { transition: translate 380ms cubic-bezier(.34, 1.32, .64, 1), opacity 160ms cubic-bezier(.2, 0, 0, 1); }
+  }
+  /* Pendant qu'on la tire, la pastille suit le doigt sans ressort. */
+  [data-pastille][data-pret] > .pastille[data-glisse] { transition: opacity 160ms cubic-bezier(.2, 0, 0, 1); }
+  /* Les boutons laissent voir la pastille : leur propre fond « actif » s'efface, la couleur du texte reste. */
+  .choix[data-pastille] { touch-action: pan-y; }
+  .choix[data-pastille] button { transition: color 150ms, border-color 150ms; }
+  .choix[data-pastille] button.actif { background: transparent; border-color: transparent; }
+  .choix[data-pastille] > .pastille::after { display: none; }
+  [data-pastille] .survol { color: #fff !important; text-shadow: 0 0 10px rgba(255, 181, 71, .55); }
+  @media (prefers-reduced-motion: reduce) {
+    [data-pastille] > .pastille, [data-pastille] > .pastille > i { transition: none !important; }
+  }
+</style>
+<script>
+(() => {
+  const calme = matchMedia("(prefers-reduced-motion: reduce)");
+  const items = c => [...c.children].filter(e => e.matches("button, a"));
+
+  function brancher(c, options = {}) {
+    if (!c || c.dataset.pastille != null) return;
+    c.dataset.pastille = "";
+    const p = document.createElement("span"); p.className = "pastille"; p.setAttribute("aria-hidden", "true");
+    p.appendChild(document.createElement("i"));
+    c.appendChild(p);
+    let tirage = null, aTire = false, survol = null, derniere = null;
+
+    const actif = () => items(c).find(e => e.classList.contains("actif")) || null;
+    const enLigne = l => l.length > 1 && l.every(e => e.offsetTop === l[0].offsetTop);
+    function placer(e, x) {   // x : position imposée pendant un tirage
+      if (!e || !e.offsetWidth) return;
+      p.style.width = e.offsetWidth + "px"; p.style.height = e.offsetHeight + "px";
+      p.style.setProperty("--px", (x ?? e.offsetLeft) + "px"); p.style.setProperty("--py", e.offsetTop + "px");
+    }
+    function synchro() {
+      if (options.avant) options.avant(c);
+      if (tirage && tirage.actif) return;
+      const a = actif();
+      if (a) { placer(a); p.dataset.vue = ""; derniere = a; }
+      else { if (derniere && derniere.isConnected) placer(derniere); delete p.dataset.vue; }   // s'efface sur place
+      if (!c.dataset.pret && c.offsetWidth) requestAnimationFrame(() => requestAnimationFrame(() => { c.dataset.pret = ""; }));
+    }
+    function allumer(e) {
+      if (e === survol) return;
+      if (survol) survol.classList.remove("survol");
+      survol = e; if (e) e.classList.add("survol");
+    }
+    const plusProche = (l, x) => l.reduce((m, e) => Math.abs(e.offsetLeft + e.offsetWidth / 2 - x) < Math.abs(m.offsetLeft + m.offsetWidth / 2 - x) ? e : m);
+
+    c.addEventListener("pointerdown", ev => {
+      if (ev.pointerType === "mouse" && ev.button !== 0) return;
+      const l = items(c); if (!enLigne(l)) return;
+      const sous = ev.target.closest("button, a"); const depart = actif() || (sous && l.includes(sous) ? sous : null);
+      if (!depart) return;
+      tirage = { id: ev.pointerId, x0: ev.clientX, base: depart.offsetLeft, depart, actif: false, vx: 0, px: ev.clientX, t: ev.timeStamp };
+      aTire = false;
+      if (actif()) p.dataset.tenue = "";
+    });
+    c.addEventListener("pointermove", ev => {
+      const d = tirage; if (!d || d.id !== ev.pointerId) return;
+      const dx = ev.clientX - d.x0;
+      if (!d.actif) {
+        if (Math.abs(dx) < 8) return;
+        d.actif = true; aTire = true;
+        try { c.setPointerCapture(ev.pointerId); } catch (_) {}
+        p.dataset.glisse = ""; p.dataset.tenue = ""; p.dataset.vue = "";
+      }
+      d.vx = (ev.clientX - d.px) / Math.max(ev.timeStamp - d.t, 1) * 1000; d.px = ev.clientX; d.t = ev.timeStamp;
+      const l = items(c), min = l[0].offsetLeft, max = l[l.length - 1].offsetLeft;
+      const x = Math.max(min, Math.min(max, d.base + dx));
+      d.xp = x; placer(d.depart, x);
+      allumer(plusProche(l, x + d.depart.offsetWidth / 2));
+    });
+    function fin(ev, valider) {
+      const d = tirage; if (!d || d.id !== ev.pointerId) return;
+      tirage = null;
+      delete p.dataset.glisse; delete p.dataset.tenue;
+      const cible = survol; allumer(null);
+      if (d.actif && valider) {
+        // L'élan du geste est projeté (vitesse × 0,099 s) : on vise l'onglet le plus proche du point d'arrivée.
+        const l = items(c), e = plusProche(l, (d.xp ?? d.base) + d.depart.offsetWidth / 2 + d.vx * 0.099) || cible;
+        if (e && !e.classList.contains("actif")) { e.click(); requestAnimationFrame(synchro); return; }
+      }
+      synchro();
+    }
+    c.addEventListener("pointerup", ev => fin(ev, true));
+    c.addEventListener("pointercancel", ev => fin(ev, false));
+    c.addEventListener("lostpointercapture", ev => { if (tirage && tirage.actif) fin(ev, false); });
+    // Après un glissé, le bouton sous le doigt ne doit pas s'ouvrir en plus (le clic du programme, lui, passe).
+    c.addEventListener("click", ev => { if (aTire && ev.isTrusted) { ev.preventDefault(); ev.stopPropagation(); } aTire = false; }, true);
+
+    new MutationObserver(synchro).observe(c, { subtree: true, childList: true, attributes: true, attributeFilter: ["class"] });
+    if ("ResizeObserver" in window) new ResizeObserver(synchro).observe(c); else addEventListener("resize", synchro);
+    synchro();
+    return { synchro };
+  }
+
+  // Barre du téléphone : icône au-dessus, libellé dessous (y compris le bouton « Équipe » ajouté par l'organigramme).
+  function etiqueter(c) {
+    items(c).forEach(e => {
+      if (e.querySelector(".lib")) return;
+      const t = e.textContent.trim(), m = t.match(/^(\S+)\s+(.+)$/);
+      if (!m) return;
+      e.textContent = "";
+      const ic = document.createElement("span"); ic.className = "ic"; ic.setAttribute("aria-hidden", "true"); ic.textContent = m[1];
+      const lib = document.createElement("span"); lib.className = "lib"; lib.textContent = m[2];
+      e.append(ic, lib);
+    });
+  }
+
+  ["choixVue", "choixGroupe"].forEach(id => brancher(document.getElementById(id)));
+  const barre = document.getElementById("mbarre");
+  if (barre) {
+    brancher(barre, { avant: etiqueter });
+    // Repliée quand on descend vite dans un panneau, dépliée dès qu'on remonte ou en haut du panneau.
+    const vu = new WeakMap();
+    document.addEventListener("scroll", ev => {
+      const el = ev.target === document ? document.scrollingElement : ev.target;
+      if (!el || barre.contains(el)) return;
+      const y = el.scrollTop, t = performance.now(), avant = vu.get(el) || { y, t };
+      const v = (y - avant.y) / Math.max(t - avant.t, 1) * 1000;
+      vu.set(el, { y, t });
+      if (y < 80) delete barre.dataset.repliee;
+      else if (v > 1050) barre.dataset.repliee = "";
+      else if (v < -80) delete barre.dataset.repliee;
+    }, { capture: true, passive: true });
+    // Un panneau qui s'ouvre ou se ferme remet la barre en grand.
+    new MutationObserver(() => delete barre.dataset.repliee).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+  }
+})();
+</script>

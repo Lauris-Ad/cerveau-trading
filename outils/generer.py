@@ -179,6 +179,9 @@ def construire_laurisverse(coffre, out, pages, episodes, tous=None, prog=None):
     org = RACINE / "laurisverse" / "organigramme.html"
     if org.exists():
         ajout += "\n" + org.read_text(encoding="utf-8")
+    barre = RACINE / "laurisverse" / "barre.html"   # pastille des barres d'onglets, après l'organigramme
+    if barre.exists():
+        ajout += "\n" + barre.read_text(encoding="utf-8")
     page_lv = modele.replace("/*__DONNEES__*/null", json_txt).replace("</body>", ajout + "\n</body>")
     page_lv = page_lv.replace("<head>", '<head>\n<link rel="apple-touch-icon" href="couverture.png">\n<meta name="apple-mobile-web-app-capable" content="yes">', 1)
     (out / "laurisverse.html").write_text(page_lv, encoding="utf-8")

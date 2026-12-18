@@ -10,15 +10,27 @@
     .entete .sous { font-size: 9.5px; letter-spacing: .2em; }
     .entete .stats { font-size: 11px; }
     .sortieCinema, #cinema, label.case:has(#cRepli) { display: none !important; }
-    .mbarre { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; gap: 6px;
-      padding: 8px 10px calc(8px + env(safe-area-inset-bottom)); background: rgba(10,8,18,.92);
-      border-top: 1px solid var(--bord); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
-    .mbarre button, .mbarre a { flex: 1; font: inherit; font-size: 13px; color: var(--texte); background: rgba(255,255,255,.06);
-      border: 1px solid var(--bord); border-radius: 12px; padding: 10px 4px; text-align: center; text-decoration: none; min-height: 46px; }
-    .mbarre .actif { background: rgba(255,181,71,.2); border-color: rgba(255,181,71,.6); }
+    /* Barre du bas : pilule flottante, une pastille glisse d'un onglet à l'autre (moteur dans barre.html). */
+    .mbarre { display: flex; position: fixed; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 40;
+      padding: 6px; border-radius: 22px; background: rgba(12,10,20,.9); border: 1px solid var(--bord);
+      box-shadow: 0 10px 30px rgba(0,0,0,.45); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
+      transform-origin: 50% 100%; transition: translate 420ms cubic-bezier(.22,1,.36,1), scale 420ms cubic-bezier(.22,1,.36,1); }
+    .mbarre button, .mbarre a { flex: 1 1 0; min-width: 0; font: inherit; color: rgba(232,230,225,.72); background: transparent; border: 0;
+      border-radius: 16px; padding: 7px 2px 6px; min-height: 52px; text-decoration: none; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 2px; -webkit-tap-highlight-color: transparent; transition: color 150ms; }
+    .mbarre .ic { font-size: 19px; line-height: 1; transition: scale 200ms cubic-bezier(.34,1.32,.64,1); }
+    .mbarre .lib { font-size: 10.5px; font-weight: 600; letter-spacing: .01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;
+      transition: opacity 180ms cubic-bezier(.2,0,0,1); }
+    .mbarre .actif { color: var(--accent); }
+    .mbarre .actif .ic, .mbarre .survol .ic { scale: 1.12; }
+    .mbarre > .pastille { border-radius: 16px; }
+    .mbarre[data-repliee] { translate: 0 10px; scale: .9; }
+    .mbarre[data-repliee] .lib { opacity: 0; }
+    @media (prefers-reduced-motion: reduce) { .mbarre, .mbarre .ic, .mbarre .lib { transition: none; } }
     /* Les panneaux deviennent des feuilles qui montent du bas */
     .guide, .panneau, .podcasts, .fiche { position: fixed !important; left: 8px !important; right: 8px !important; top: auto !important;
-      bottom: calc(70px + env(safe-area-inset-bottom)) !important; width: auto !important; max-width: none !important;
+      bottom: calc(80px + env(safe-area-inset-bottom)) !important; width: auto !important; max-width: none !important;
       max-height: 58vh !important; overflow-y: auto; border-radius: 16px !important; z-index: 35;
       background: rgba(13, 11, 22, .97) !important; animation: none !important; opacity: 1 !important; filter: none !important; letter-spacing: normal; }
     .fiche .ep-zone { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
@@ -61,12 +73,12 @@
   <div class="liens"><a href="quiz.html">✓ Passer le quiz</a><a href="index.html">Tous les épisodes</a></div>
 </div>
 
-<nav class="mbarre" id="mbarre">
-  <button data-p="guide">🧭 Guide</button>
-  <button data-p="podcasts">🎧 Podcasts</button>
-  <button data-p="vue">⚙︎ Vue</button>
-  <a href="marche.html">📈 Marché</a>
-  <a href="quiz.html">✓ Quiz</a>
+<nav class="mbarre" id="mbarre" aria-label="Onglets">
+  <button data-p="guide"><span class="ic" aria-hidden="true">🧭</span><span class="lib">Guide</span></button>
+  <button data-p="podcasts"><span class="ic" aria-hidden="true">🎧</span><span class="lib">Podcasts</span></button>
+  <button data-p="vue"><span class="ic" aria-hidden="true">⚙︎</span><span class="lib">Vue</span></button>
+  <a href="marche.html"><span class="ic" aria-hidden="true">📈</span><span class="lib">Marché</span></a>
+  <a href="quiz.html"><span class="ic" aria-hidden="true">✓</span><span class="lib">Quiz</span></a>
 </nav>
 
 <script>
