@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16 10:58",
+ "maj": "2026-12-18 17:07",
  "cycles": [
   {
    "n": 1,
@@ -1953,13 +1953,71 @@
    "dire": "Les prochains rapports de l'usine diront aussi ce que donne l'idée sans ses 5 meilleurs trades et si elle fait mieux que simplement acheter et garder.",
    "agents": [],
    "date": "2026-12-16"
+  },
+  {
+   "n": 111,
+   "axe": "C",
+   "titre": "Dukascopy : lecture des conditions (BACKLOG 105) — arrêt avant téléchargement",
+   "dire": "Dukascopy autorise l'usage personnel mais interdit les robots sans son accord écrit ; je n'ai rien téléchargé. Si tu veux ces données, il faut les exporter toi-même depuis leur site, ou leur demander l'accord.",
+   "agents": [],
+   "date": "2026-12-16"
+  },
+  {
+   "n": 112,
+   "axe": "C",
+   "titre": "Données : plus de cryptos depuis Binance Vision (univers « cryptoslarge »)",
+   "dire": "L'usine peut maintenant tester une idée sur 54 cryptos (les 14 + 40 nouvelles, dont 3 délistées), avec 5 à 9 ans d'historique chacune ; les dates du test final sont figées et aucun test n'a encore été lancé.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "session",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "n": 113,
+   "axe": "C",
+   "titre": "Données : Nasdaq 100 et S&P 500 en 1 h depuis 2010 (HistData, univers « indices1h »)",
+   "dire": "On a maintenant 16 ans de Nasdaq 100 et S&P 500 en bougies 1 h (contre 2,4 ans), avec l'heure corrigée et le test final figé avant tout essai.",
+   "agents": [],
+   "date": "2026-12-18"
+  },
+  {
+   "n": 114,
+   "axe": "C",
+   "titre": "Rebond après un krach de 24 h, 40 cryptos nouvelles (pré-enregistrement)",
+   "dire": "Le rebond après une chute de 20 % en 24 h gagne nettement sur 40 nouvelles cryptos (+4,1 % par trade, 857 trades), mais le krach de mars 2020 fait baisser le portefeuille de 26,8 % : au-delà des 20 % permis, l'idée est archivée.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": "rôle tenu par la session PC"
+    }
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "n": 115,
+   "axe": "C",
+   "titre": "Séance US sur le Nasdaq 100 : ORB 5 min et zone de bruit (pré-enregistrement)",
+   "dire": "Sur 11 ans de Nasdaq 100, l'ORB 5 min et la zone de bruit gagnent un peu avant frais, mais presque rien après les coûts du micro future (+0,004 % et +0,012 % par trade), avec des baisses de 75 % et 52 % : les deux sont archivées, et le simulateur prop firm ne fait pas mieux que le hasard.",
+   "agents": [],
+   "date": "2026-12-18"
   }
  ],
  "strategies": {
-  "testees": 61,
-  "archivees": 61,
+  "testees": 64,
+  "archivees": 64,
   "candidates": 0,
-  "variantes": 69
+  "variantes": 72
  },
  "prochaine": "Fait (cycle 60, nuit du 09/12) : sauvegarde quotidienne Outil/sauvegarde.py + Sauvegarde.bat, tâche cachée Sauvegarde trading (4 h 30, WakeToRun faux, StartWhenAvailable vrai) ; zip daté dans OneDrive\\Sauvegardes-Trading (coffre entier sans caches, XML des tâches, pip-freeze, MANIFEST sha256 ; jamais le jeton) ; aucune rotation ; restaurersauvegarde.md ; surveillée par controletaches.py (> 48 h = alerte) et affichée sur le dashboard"
 }
