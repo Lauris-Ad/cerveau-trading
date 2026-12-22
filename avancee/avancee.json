@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18 17:07",
+ "maj": "2026-12-22 17:01",
  "cycles": [
   {
    "n": 1,
@@ -2011,13 +2011,511 @@
    "dire": "Sur 11 ans de Nasdaq 100, l'ORB 5 min et la zone de bruit gagnent un peu avant frais, mais presque rien après les coûts du micro future (+0,004 % et +0,012 % par trade), avec des baisses de 75 % et 52 % : les deux sont archivées, et le simulateur prop firm ne fait pas mieux que le hasard.",
    "agents": [],
    "date": "2026-12-18"
+  },
+  {
+   "n": 116,
+   "axe": "C",
+   "titre": "Rebond après une chute rapide, S&P 500 et Nasdaq 100 en 1 h (pré-enregistrement)",
+   "dire": "Le rebond après une forte chute ne marche pas assez sur le Nasdaq et le S&P 500 en 1 h : +0,02 % et −0,18 % par trade après frais, avec des baisses de 32 % et 40 %. Les deux variantes sont archivées.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": "rôle tenu par la session PC"
+    }
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "n": 117,
+   "axe": "C",
+   "titre": "Cassure dans la tendance de fond, S&P 500 et Nasdaq 100 en 4 h (pré-enregistrement)",
+   "dire": "La cassure sur le Nasdaq et le S&P 500 en 4 h gagne un peu dans sa version lente (+0,33 % par trade), mais moins que des achats au hasard et bien moins que garder l'indice. Les deux variantes sont archivées.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": "rôle tenu par la session PC"
+    }
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "n": 118,
+   "axe": "C",
+   "titre": "Hausse avant les décisions de la Fed, S&P 500 et Nasdaq 100 en 1 h (pré-enregistrement)",
+   "dire": "Acheter 24 h avant la Fed gagne +0,13 % avant frais, mais perd −0,17 % après : archivé.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": "rôle tenu par la session PC"
+    }
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "n": 119,
+   "axe": "C",
+   "titre": "Semaines paires du cycle de la Fed, S&P 500 et Nasdaq 100 en 1 h (pré-enregistrement)",
+   "dire": "Les semaines paires de la Fed perdent −0,04 % par trade et font moins bien que le hasard : archivé.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": "rôle tenu par la session PC"
+    }
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "n": 120,
+   "axe": "C",
+   "titre": "Investi quand le VIX est sous sa médiane d'un an, S&P 500 et Nasdaq 100 en 4 h (pré-enregistrement)",
+   "dire": "Rester investi quand le VIX est calme gagne +0,22 % par trade, moins que le hasard, avec une baisse de 24,7 % : archivé.",
+   "agents": [
+    {
+     "id": "chef",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": "rôle tenu par la session PC"
+    }
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "n": 121,
+   "axe": "C",
+   "titre": "Élan entre cryptos, achats et ventes, 37 cryptos ajoutées (pré-enregistrement)",
+   "dire": "L'idée de l'élan entre cryptos perd −1,08 % par trade après coûts : archivée.",
+   "agents": [
+    {
+     "id": "markets-backtest",
+     "issue": ""
+    },
+    {
+     "id": "puis",
+     "issue": ""
+    },
+    {
+     "id": "markets-geopolitique",
+     "issue": ""
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "faut",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 122,
+   "axe": "C",
+   "titre": "Criblage 4 : 186 228 essais sur 40 cryptos et deux indices, 0 confirmé",
+   "dire": "Le criblage 4 a testé 186 228 essais et n'a rien confirmé : aucune stratégie retenue.",
+   "agents": [
+    {
+     "id": "markets-geopolitique",
+     "issue": ""
+    },
+    {
+     "id": "markets-bot-dev",
+     "issue": "moteur"
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": ""
+    },
+    {
+     "id": "tous",
+     "issue": ""
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "corrig",
+     "issue": ""
+    },
+    {
+     "id": "puis",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 123,
+   "axe": "C",
+   "titre": "Décalage d'une heure des indices HistData : preuve et effet sur les cycles 115 à 120 (information)",
+   "dire": "Les heures des indices de 2019 à 2021 étaient décalées d'une heure ; corrigées, aucun verdict ne change.",
+   "agents": [
+    {
+     "id": "markets-bot-dev",
+     "issue": ""
+    },
+    {
+     "id": "orchestrateur",
+     "issue": ""
+    },
+    {
+     "id": "mars",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 124,
+   "axe": "C",
+   "titre": "Criblage 5 : séance US en 5 minutes, 172 644 essais, 0 passant",
+   "dire": "Le criblage 5 a testé 172 644 essais sur la séance américaine et n'a retenu aucune stratégie.",
+   "agents": [
+    {
+     "id": "markets-bot-dev",
+     "issue": ""
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": ""
+    },
+    {
+     "id": "tout",
+     "issue": ""
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "sur",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 125,
+   "axe": "C",
+   "titre": "Étude de puissance : ce que nos données peuvent voir",
+   "dire": "J'ai mesuré ce que nos données peuvent vraiment voir : de petits gains sur le Nasdaq et le S&P 500 en moins d'une heure, mais seulement de gros gains sur les cryptos.",
+   "agents": [
+    {
+     "id": "markets-bot-dev",
+     "issue": "étude"
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "puis",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 126,
+   "axe": "C",
+   "titre": "Fichiers 1 h du Nasdaq et du S&P 500 remis à la bonne heure",
+   "dire": "« Les heures du Nasdaq et du S&P 500 sont maintenant justes dans l'outil, et aucun ancien verdict ne change. »",
+   "agents": [
+    {
+     "id": "markets-bot-dev",
+     "issue": "fichiers et brique"
+    },
+    {
+     "id": "hocs",
+     "issue": "GO"
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 127,
+   "axe": "C",
+   "titre": "Recherche d'idées publiées assez grosses pour être vues : zéro retenue",
+   "dire": "« J'ai cherché de nouvelles idées dans les études publiées, et aucune ne dépasse nos frais d'assez loin pour être testée. »",
+   "agents": [
+    {
+     "id": "markets-geopolitique",
+     "issue": "recherche"
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "trois",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 128,
+   "axe": "C",
+   "titre": "Criblage 6 suspendu avant calcul : données trop courtes pour trancher",
+   "dire": "« J'ai préparé un test sur de nouvelles données crypto, puis je l'ai arrêté avant de le lancer, car il n'aurait rien pu prouver. »",
+   "agents": [
+    {
+     "id": "markets-bot-dev",
+     "issue": "collecte"
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": "NO-GO sur le protocole de 40 essais"
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "puis",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 129,
+   "axe": "C",
+   "titre": "Deux petites corrections : bougies 4 h et chiffre H20",
+   "dire": "« J'ai expliqué un écart de compte et corrigé un chiffre, sans changer aucun résultat. »",
+   "agents": [
+    {
+     "id": "markets-bot-dev",
+     "issue": ""
+    },
+    {
+     "id": "hocs",
+     "issue": "GO"
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 130,
+   "axe": "A",
+   "titre": "Dashboard : mode prop firm et carte des criblages",
+   "dire": "« Le dashboard dit maintenant si une courbe de paper trade aurait passé une évaluation de prop firm. »",
+   "agents": [
+    {
+     "id": "markets-data-dashboard",
+     "issue": ""
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "corrig",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 131,
+   "axe": "B",
+   "titre": "Orderflow mesuré avant d'y croire, et leçon 48",
+   "dire": "« Le delta raconte bien ce qui vient de se passer, mais il n'annonce presque rien de la suite sur BTC et ETH. »",
+   "agents": [
+    {
+     "id": "markets-bot-dev",
+     "issue": "mesure"
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "une",
+     "issue": ""
+    },
+    {
+     "id": "le",
+     "issue": ""
+    },
+    {
+     "id": "markets-pedagogue",
+     "issue": "leçon"
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 132,
+   "axe": "B",
+   "titre": "Données NQ réelles : note pour décision de Lauris",
+   "dire": "« N'achète pas encore de données NQ : on écrit d'abord le test, on prend l'essai gratuit ensuite. »",
+   "agents": [
+    {
+     "id": "markets-geopolitique",
+     "issue": ""
+    },
+    {
+     "id": "web-fetch",
+     "issue": "relecture des pages"
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "corrig",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 133,
+   "axe": "B",
+   "titre": "Test d'orderflow sur le NQ écrit, puis suspendu avant tout achat",
+   "dire": "« J'ai écrit le test d'orderflow sur le NQ, et il montre qu'il vaut mieux ne pas payer de données pour l'instant. »",
+   "agents": [
+    {
+     "id": "avocat-du-diable",
+     "issue": ""
+    },
+    {
+     "id": "puis",
+     "issue": ""
+    },
+    {
+     "id": "markets-bot-dev",
+     "issue": "lecteur de trades"
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "un",
+     "issue": ""
+    },
+    {
+     "id": "web-fetch",
+     "issue": ""
+    },
+    {
+     "id": "texte",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 134,
+   "axe": "C",
+   "titre": "Rebond après krach avec plafond : refusé avant calcul, et effet moins solide que prévu",
+   "dire": "« Je n'ai pas relancé le rebond après krach : ce serait une réparation interdite, et sa preuve était plus fragile qu'elle n'en avait l'air. »",
+   "agents": [
+    {
+     "id": "avocat-du-diable",
+     "issue": "NO-GO : réparation interdite"
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 135,
+   "axe": "C",
+   "titre": "Tendance sur 48 secteurs américains : arrêtée avant calcul",
+   "dire": "« J'ai arrêté le test sur les secteurs : l'étude elle-même montre une baisse deux fois plus grosse que notre limite. »",
+   "agents": [
+    {
+     "id": "web-fetch",
+     "issue": "sources"
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": "GO avec conditions"
+    },
+    {
+     "id": "markets-backtest",
+     "issue": "programme et 9 tests sur données fabriquées"
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "sans",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 136,
+   "axe": "B",
+   "titre": "Propositions de règles : score regroupé, taille à risque visé, portefeuille",
+   "dire": "« Je propose des règles pour fixer la taille des positions à l'avance ; c'est à toi de décider. »",
+   "agents": [
+    {
+     "id": "aucun",
+     "issue": ""
+    },
+    {
+     "id": "crit",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 137,
+   "axe": "A",
+   "titre": "Suivi des prochains krachs, score regroupé dans les rapports, règle de taille relue",
+   "dire": "« Je surveille maintenant les prochains krachs sur 51 cryptos, sans argent, pour savoir si le rebond est réel. »",
+   "agents": [
+    {
+     "id": "markets-bot-dev",
+     "issue": ""
+    },
+    {
+     "id": "53",
+     "issue": ""
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": ""
+    },
+    {
+     "id": "version",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-22"
   }
  ],
  "strategies": {
-  "testees": 64,
-  "archivees": 64,
+  "testees": 70,
+  "archivees": 70,
   "candidates": 0,
-  "variantes": 72
+  "variantes": 80
  },
- "prochaine": "Fait (cycle 60, nuit du 09/12) : sauvegarde quotidienne Outil/sauvegarde.py + Sauvegarde.bat, tâche cachée Sauvegarde trading (4 h 30, WakeToRun faux, StartWhenAvailable vrai) ; zip daté dans OneDrive\\Sauvegardes-Trading (coffre entier sans caches, XML des tâches, pip-freeze, MANIFEST sha256 ; jamais le jeton) ; aucune rotation ; restaurersauvegarde.md ; surveillée par controletaches.py (> 48 h = alerte) et affichée sur le dashboard"
+ "prochaine": "Paper trading des ETF (si une idée ETF devient candidate) : source Yahoo journalière en direct pour papertrade.py, avec les mêmes bougies mensuelles que l'usine"
 }

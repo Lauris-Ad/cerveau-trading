@@ -34,7 +34,8 @@ def main(journal, backlog, registre):
     prochaine = None
     for ligne in Path(backlog).read_text(encoding="utf-8").splitlines():
         m = re.match(r"^\|\s*(\d+)\s*\|\s*([ABC])\s*\|\s*(.+?)\s*\|", ligne)
-        if m:
+        # une tâche finie ou refusée reste dans le tableau : elle n'est pas « la prochaine »
+        if m and not re.match(r"[*\s]*(\(\w\)\s*)?[*\s]*(Fait|Refusé|Suspendu)", m.group(3)):
             prochaine = re.sub(r"\s+", " ", re.sub(r"[*_`«»]", "", m.group(3))).split(". ")[0].strip()
             break
     sortie = Path(__file__).parent / "avancee.json"

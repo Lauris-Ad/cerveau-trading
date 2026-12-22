@@ -1237,5 +1237,96 @@
 "episode": "e46",
 "q": "Pourquoi les prop firms aiment le NQ, et pourquoi le taux de base reste vrai ?",
 "r": "Contrat standard, liquide, ouvert presque 23 h/24 ; mais la grande majorité des day traders perdent quand même."
+},
+{
+"id": "l47-q1",
+"lecon": "47",
+"episode": "e47",
+"q": "Avec 100 joueurs, pourquoi n'est-ce pas étonnant que l'un d'eux fasse 9 piles sur 10 ?",
+"r": "Un joueur a environ 1 % de chances ; avec 100 joueurs, il y a environ 66 % de chances qu'au moins un y arrive, sans aucun talent."
+},
+{
+"id": "l47-q2",
+"lecon": "47",
+"episode": "e47",
+"q": "Que fait la correction de Bonferroni, avec tes mots ?",
+"r": "Elle partage le risque accepté entre tous les essais, donc chaque essai doit faire beaucoup mieux pour passer."
+},
+{
+"id": "l47-q3",
+"lecon": "47",
+"episode": "e47",
+"q": "Au criblage 4, 2 grilles au hasard sur 99 ont dépassé 5,025. Qu'est-ce que ça t'apprend ?",
+"r": "Même avec une barre haute, le hasard passe parfois : un dépassement seul ne prouve rien, il faut une confirmation."
+},
+{
+"id": "l47-q4",
+"lecon": "47",
+"episode": "e47",
+"q": "L'idée faisait +0,270 % en découverte puis −0,179 % en confirmation. Que conclus-tu, et que ne dois-tu pas faire ensuite ?",
+"r": "Elle n'est pas confirmée : on l'écarte. Ne pas la retoucher ni assouplir la règle pour la faire passer."
+},
+{
+"id": "l47-q5",
+"lecon": "47",
+"episode": "e47",
+"q": "Pourquoi « 0 confirmé » ne prouve-t-il pas qu'aucune stratégie ne marche ?",
+"r": "La puissance est limitée : un effet petit ou moyen peut être raté, et seule une grille précise a été testée sur des données précises."
+},
+{
+"id": "l48-q1",
+"lecon": "48",
+"episode": "e48",
+"q": "Avec tes mots, quelle différence entre « expliquer » et « annoncer » ?",
+"r": "Expliquer, c'est décrire ce qui se passe dans la bougie en cours ; annoncer, c'est dire ce que fera la suivante. Comme des traces dans la neige : elles montrent où on a marché, pas le prochain pas."
+},
+{
+"id": "l48-q2",
+"lecon": "48",
+"episode": "e48",
+"q": "Qu'est-ce que le delta, et qu'est-ce que le CVD ?",
+"r": "Le delta est le volume des achats agressifs moins celui des ventes agressives sur une période. Le CVD additionne ces deltas au fil du temps."
+},
+{
+"id": "l48-q3",
+"lecon": "48",
+"episode": "e48",
+"q": "Que veut dire la corrélation de 0,66 à 0,69 ?",
+"r": "Dans une même bougie, delta et variation du prix vont fortement ensemble (maximum 1), en 5, 15 et 60 minutes sur BTC et ETH."
+},
+{
+"id": "l48-q4",
+"lecon": "48",
+"episode": "e48",
+"q": "Pourquoi ce lien fort ne permet-il pas de gagner à la bougie suivante ?",
+"r": "Il porte sur la même bougie, dont le delta complet n'est connu qu'à la clôture. Avec la suivante, la corrélation tombe entre −0,055 et −0,034."
+},
+{
+"id": "l48-q5",
+"lecon": "48",
+"episode": "e48",
+"q": "L'écart de suite va de 0,007 à 0,013 % et les frais sont de 0,30 %. Que conclus-tu ?",
+"r": "Les frais sont au moins 20 fois plus gros : en 5 et 15 minutes, l'effet, en sens inverse du delta, n'est pas exploitable chez nous."
+},
+{
+"id": "l48-q6",
+"lecon": "48",
+"episode": "e48",
+"q": "L'absorption a donné 2 à 60 cas. Est-elle prouvée fausse ?",
+"r": "Non. C'est trop peu pour conclure : ni preuve pour, ni preuve contre, et seulement pour la définition testée."
+},
+{
+"id": "l48-q7",
+"lecon": "48",
+"episode": "e48",
+"q": "Qu'a montré la mesure sur les divergences ?",
+"r": "Pas plus de retournements que les mêmes sommets ou creux sans divergence ; sur BTC en 5 minutes même un peu moins (+0,003 % contre +0,014 %), loin sous les frais."
+},
+{
+"id": "l48-q8",
+"lecon": "48",
+"episode": "e48",
+"q": "Pourquoi ces résultats ne disent-ils rien de sûr sur le NQ ?",
+"r": "La mesure porte sur BTC et ETH, sans carnet d'ordres, et nos données NQ n'ont pas de volume."
 }
 ]
