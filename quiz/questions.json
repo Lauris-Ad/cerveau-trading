@@ -1328,5 +1328,61 @@
 "episode": "e48",
 "q": "Pourquoi ces résultats ne disent-ils rien de sûr sur le NQ ?",
 "r": "La mesure porte sur BTC et ETH, sans carnet d'ordres, et nos données NQ n'ont pas de volume."
+},
+{
+"id": "l49-q1",
+"lecon": "49",
+"episode": "e49",
+"q": "Qu'appelle-t-on ici le « bruit » ?",
+"r": "Les allers-retours ordinaires du prix, comme les petites vagues au bord de l'eau. Ils peuvent toucher un stop sans rien dire de la direction."
+},
+{
+"id": "l49-q2",
+"lecon": "49",
+"episode": "e49",
+"q": "Stop à 0,20 % : à quelle heure est-il le plus souvent touché, 9 h 30 ou 12 h 30 ? Avec quels chiffres ?",
+"r": "À 9 h 30 (heure de New York) : 51 % en 30 minutes, contre 18 % à 12 h 30."
+},
+{
+"id": "l49-q3",
+"lecon": "49",
+"episode": "e49",
+"q": "Prix d'exemple 20 000 : que vaut un stop à 0,20 % en points et en dollars par MNQ, hors frais ?",
+"r": "40 points, soit 80 $ par MNQ (1 point = 2 $)."
+},
+{
+"id": "l49-q4",
+"lecon": "49",
+"episode": "e49",
+"q": "À 9 h 30, que se passe-t-il quand le stop passe de 0,10 % à 0,50 % ?",
+"r": "Il est touché moins souvent (73 % puis 15 %), mais coûte plus : dans l'exemple, 44 $ puis 204 $ par MNQ, frais compris."
+},
+{
+"id": "l49-q5",
+"lecon": "49",
+"episode": "e49",
+"q": "Quel effet a le VIX de la veille sur un stop à 0,20 % à l'ouverture ?",
+"r": "Plus il est haut, plus le stop est touché : 41 % sous 15, 63 % entre 20 et 30, 76 % à 30 et plus."
+},
+{
+"id": "l49-q6",
+"lecon": "49",
+"episode": "e49",
+"q": "Jours de Fed à 14 h 00 : qu'a-t-on mesuré, et pourquoi rester prudent ?",
+"r": "Stop à 0,20 % touché à 62 % contre 24 % sur l'ensemble des jours. Mais il n'y a que 69 séances."
+},
+{
+"id": "l49-q7",
+"lecon": "49",
+"episode": "e49",
+"q": "Qu'est-ce qui décide du nombre de contrats ?",
+"r": "La somme risquée en dollars, divisée par le coût d'un contrat si le stop est touché (distance du stop et frais), arrondie vers le bas. Parfois le résultat est zéro."
+},
+{
+"id": "l49-q8",
+"lecon": "49",
+"episode": "e49",
+"q": "Un stop plus large fait-il gagner de l'argent ?",
+"r": "Non. Il est seulement touché moins souvent et coûte plus. Sans direction, le résultat moyen d'une entrée au hasard reste moins les frais."
 }
 ]

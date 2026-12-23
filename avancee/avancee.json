@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22 17:01",
+ "maj": "2026-12-23 04:49",
  "cycles": [
   {
    "n": 1,
@@ -2509,6 +2509,183 @@
     }
    ],
    "date": "2026-12-22"
+  },
+  {
+   "n": 138,
+   "axe": "C",
+   "titre": "CRITERES v4 : score regroupé par semaine pour les idées à plusieurs marchés",
+   "dire": "« Une idée sur plusieurs marchés doit maintenant prouver son gain semaine par semaine, pas seulement trade par trade. »",
+   "agents": [
+    {
+     "id": "hocs",
+     "issue": "contrôle du code : GO"
+    },
+    {
+     "id": "code",
+     "issue": ""
+    },
+    {
+     "id": "tests",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 139,
+   "axe": "C",
+   "titre": "CRITERES v5 : taille à risque visé pour les idées d'au moins 5 marchés",
+   "dire": "« La règle de taille est en place, mais elle ne servira qu'avec des marchés que nous n'avons jamais regardés. »",
+   "agents": [
+    {
+     "id": "avocat-du-diable",
+     "issue": ""
+    },
+    {
+     "id": "puis",
+     "issue": ""
+    },
+    {
+     "id": "hocs",
+     "issue": "contrôle final : GO"
+    },
+    {
+     "id": "code",
+     "issue": ""
+    },
+    {
+     "id": "tests",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 140,
+   "axe": "C",
+   "titre": "Recherche d'une idée publiée neuve : rien d'assez solide",
+   "dire": "« J'ai comparé 8 pistes publiées, et aucune n'est assez solide pour mériter un test. »",
+   "agents": [
+    {
+     "id": "eclaireur",
+     "issue": "inventaire des 70 idées et des données"
+    },
+    {
+     "id": "markets-geopolitique",
+     "issue": ""
+    },
+    {
+     "id": "sources",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 141,
+   "axe": "C",
+   "titre": "Paper trade : taille à risque visé (§0.6)",
+   "dire": "le suivi sait maintenant doser le risque, mais il attend une donnée de taux.",
+   "agents": [
+    {
+     "id": "markets-bot-dev",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 142,
+   "axe": "C",
+   "titre": "Carte prop firm MNQ",
+   "dire": "sans avantage, une prop firm coûte presque toujours de l'argent en moyenne ; les rares exceptions demandent un très gros risque, avec environ 5 chances sur 100 de finir gagnant.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "n": 143,
+   "axe": "C",
+   "titre": "Recherche NQ/ES : aucune idée retenue",
+   "dire": "j'ai cherché sur le Nasdaq et le S&P, rien ne méritait un test.",
+   "agents": [
+    {
+     "id": "markets-geopolitique",
+     "issue": "sources"
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": "confirme zéro idée"
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "n": 144,
+   "axe": "C",
+   "titre": "Atlas du Nasdaq, sans direction",
+   "dire": "à l'ouverture, un stop serré saute une fois sur deux par simple bruit.",
+   "agents": [
+    {
+     "id": "web-fetch",
+     "issue": "dates de la Fed"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "n": 145,
+   "axe": "B",
+   "titre": "Leçon 49, le bruit du NQ",
+   "dire": "la leçon 49 est prête.",
+   "agents": [
+    {
+     "id": "markets-pedagogue",
+     "issue": ""
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "ponses",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "n": 146,
+   "axe": "C",
+   "titre": "Preuve que l'outil sait trouver",
+   "dire": "l'outil sait trouver un vrai gain quand il est assez gros, et il ne voit presque jamais de faux.",
+   "agents": [
+    {
+     "id": "markets-bot-dev",
+     "issue": "première série"
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "deux",
+     "issue": ""
+    },
+    {
+     "id": "tout",
+     "issue": ""
+    },
+    {
+     "id": "puis",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-23"
   }
  ],
  "strategies": {
