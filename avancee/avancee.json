@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23 08:06",
+ "maj": "2026-12-23 11:43",
  "cycles": [
   {
    "n": 1,
@@ -2741,6 +2741,35 @@
     {
      "id": "hocs",
      "issue": "chiffres conformes"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "n": 149,
+   "axe": "C",
+   "titre": "CRITERES v6 : la règle des idées de séance",
+   "dire": "la règle est en place, plus sévère sur la preuve, mais il faut un nouveau marché ou une brique complétée pour s'en servir.",
+   "agents": [
+    {
+     "id": "markets-bot-dev",
+     "issue": "code et tests"
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "puis",
+     "issue": ""
+    },
+    {
+     "id": "corrig",
+     "issue": ""
+    },
+    {
+     "id": "puis",
+     "issue": ""
     }
    ],
    "date": "2026-12-23"
