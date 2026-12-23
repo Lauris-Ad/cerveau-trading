@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23 04:49",
+ "maj": "2026-12-23 08:06",
  "cycles": [
   {
    "n": 1,
@@ -2683,6 +2683,64 @@
     {
      "id": "puis",
      "issue": ""
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "n": 147,
+   "axe": "C",
+   "titre": "Trois règles mesurées avant d'être proposées",
+   "dire": "une seule règle mérite d'être discutée, et elle demande une preuve plus forte.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "protocole et calcul"
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": ""
+    },
+    {
+     "id": "texte",
+     "issue": ""
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "deux",
+     "issue": ""
+    },
+    {
+     "id": "corrig",
+     "issue": ""
+    },
+    {
+     "id": "pas",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "n": 148,
+   "axe": "C",
+   "titre": "Marché neuf : l'or",
+   "dire": "si on ajoute un marché, ce sera l'or, mais aucun gain n'y est prouvé.",
+   "agents": [
+    {
+     "id": "markets-geopolitique",
+     "issue": "relevé des sources"
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": "choix de l'or confirmé comme choix de données"
+    },
+    {
+     "id": "hocs",
+     "issue": "chiffres conformes"
     }
    ],
    "date": "2026-12-23"
