@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23 11:43",
+ "maj": "2026-12-24 03:29",
  "cycles": [
   {
    "n": 1,
@@ -344,11 +344,7 @@
     },
     {
      "id": "markets-gardien-backtest",
-     "issue": ""
-    },
-    {
-     "id": "variante",
-     "issue": ""
+     "issue": "GO : règles figées le 17/11, 1 variante, t 2,0"
     },
     {
      "id": "hocs",
@@ -406,11 +402,7 @@
     },
     {
      "id": "avocat-du-diable",
-     "issue": ""
-    },
-    {
-     "id": "crypto",
-     "issue": ""
+     "issue": "GO avec réserve : idée tirée de nos propres résultats, crypto corrélées"
     },
     {
      "id": "markets-gardien-backtest",
@@ -468,11 +460,7 @@
     },
     {
      "id": "markets-gardien-backtest",
-     "issue": ""
-    },
-    {
-     "id": "aucun",
-     "issue": ""
+     "issue": "GO : contrôle ajouté, aucun seuil de CRITERES touché"
     },
     {
      "id": "hocs",
@@ -559,11 +547,7 @@
     },
     {
      "id": "markets-gardien-backtest",
-     "issue": ""
-    },
-    {
-     "id": "famille",
-     "issue": ""
+     "issue": "GO : règles du 17/11, famille FVG, t 2,4"
     },
     {
      "id": "hocs",
@@ -790,11 +774,7 @@
     },
     {
      "id": "hocs",
-     "issue": ""
-    },
-    {
-     "id": "pour",
-     "issue": ""
+     "issue": "GO pour l'archivage de la question, NO-GO pour un backtest sans demande de Lauris"
     },
     {
      "id": "knowledge-keeper",
@@ -852,35 +832,11 @@
     },
     {
      "id": "avocat-du-diable",
-     "issue": ""
-    },
-    {
-     "id": "pour",
-     "issue": ""
+     "issue": "GO pour tester la règle telle quelle ; NO-GO pour une « revue du vendredi » qui modifierait le modèle chaque semaine"
     },
     {
      "id": "hocs",
-     "issue": ""
-    },
-    {
-     "id": "aucun",
-     "issue": ""
-    },
-    {
-     "id": "md",
-     "issue": ""
-    },
-    {
-     "id": "aucun",
-     "issue": ""
-    },
-    {
-     "id": "liaison",
-     "issue": ""
-    },
-    {
-     "id": "pour",
-     "issue": ""
+     "issue": "GO : aucune dépense, aucun compte, CRITERES.md inchangé, aucun appel Cboe, liaison réseau du dashboard inchangée ; NO-GO pour afficher le cône comme signal dans le dashboard"
     },
     {
      "id": "knowledge-keeper",
@@ -1242,10 +1198,6 @@
      "issue": ""
     },
     {
-     "id": "en",
-     "issue": ""
-    },
-    {
      "id": "ex",
      "issue": ""
     }
@@ -1260,10 +1212,6 @@
    "agents": [
     {
      "id": "chef",
-     "issue": ""
-    },
-    {
-     "id": "apr",
      "issue": ""
     },
     {
@@ -1284,14 +1232,6 @@
      "issue": ""
     },
     {
-     "id": "axe",
-     "issue": ""
-    },
-    {
-     "id": "relance",
-     "issue": ""
-    },
-    {
      "id": "ex",
      "issue": ""
     }
@@ -1306,10 +1246,6 @@
    "agents": [
     {
      "id": "chef",
-     "issue": ""
-    },
-    {
-     "id": "axe",
      "issue": ""
     },
     {
@@ -1331,18 +1267,6 @@
    "agents": [
     {
      "id": "chef",
-     "issue": ""
-    },
-    {
-     "id": "auris",
-     "issue": ""
-    },
-    {
-     "id": "mes",
-     "issue": ""
-    },
-    {
-     "id": "me",
      "issue": ""
     },
     {
@@ -1407,14 +1331,6 @@
     {
      "id": "design",
      "issue": ""
-    },
-    {
-     "id": "frontend-design",
-     "issue": ""
-    },
-    {
-     "id": "motion-principes-web",
-     "issue": ""
     }
    ],
    "date": "2026-12-12"
@@ -1465,10 +1381,6 @@
    "agents": [
     {
      "id": "chef",
-     "issue": ""
-    },
-    {
-     "id": "teste",
      "issue": ""
     },
     {
@@ -1531,10 +1443,6 @@
      "issue": ""
     },
     {
-     "id": "continue",
-     "issue": ""
-    },
-    {
      "id": "markets-head",
      "issue": ""
     }
@@ -1594,10 +1502,6 @@
      "issue": ""
     },
     {
-     "id": "continue",
-     "issue": ""
-    },
-    {
      "id": "markets-backtest",
      "issue": ""
     },
@@ -1620,10 +1524,6 @@
    "agents": [
     {
      "id": "chef",
-     "issue": ""
-    },
-    {
-     "id": "continue",
      "issue": ""
     },
     {
@@ -1675,10 +1575,6 @@
     {
      "id": "guides",
      "issue": ""
-    },
-    {
-     "id": "motion-principes-web",
-     "issue": ""
     }
    ],
    "date": "2026-12-14"
@@ -1713,14 +1609,6 @@
     {
      "id": "session",
      "issue": ""
-    },
-    {
-     "id": "contr",
-     "issue": ""
-    },
-    {
-     "id": "dashboard",
-     "issue": ""
     }
    ],
    "date": "2026-12-15"
@@ -1742,10 +1630,6 @@
     {
      "id": "veille",
      "issue": ""
-    },
-    {
-     "id": "notes",
-     "issue": ""
     }
    ],
    "date": "2026-12-15"
@@ -1765,19 +1649,7 @@
      "issue": ""
     },
     {
-     "id": "tests",
-     "issue": ""
-    },
-    {
      "id": "lectures",
-     "issue": ""
-    },
-    {
-     "id": "sans",
-     "issue": ""
-    },
-    {
-     "id": "lecture",
      "issue": ""
     }
    ],
@@ -1892,14 +1764,6 @@
     },
     {
      "id": "session",
-     "issue": ""
-    },
-    {
-     "id": "contr",
-     "issue": ""
-    },
-    {
-     "id": "dashboard",
      "issue": ""
     }
    ],
@@ -2117,11 +1981,7 @@
     },
     {
      "id": "hocs",
-     "issue": ""
-    },
-    {
-     "id": "faut",
-     "issue": ""
+     "issue": "GO, défaut noté"
     }
    ],
    "date": "2026-12-22"
@@ -2142,23 +2002,11 @@
     },
     {
      "id": "avocat-du-diable",
-     "issue": ""
-    },
-    {
-     "id": "tous",
-     "issue": ""
+     "issue": "18 points, tous acceptés"
     },
     {
      "id": "hocs",
-     "issue": ""
-    },
-    {
-     "id": "corrig",
-     "issue": ""
-    },
-    {
-     "id": "puis",
-     "issue": ""
+     "issue": "NO-GO sur le texte du protocole avant lancement, corrigé, puis GO sur le résultat"
     }
    ],
    "date": "2026-12-22"
@@ -2175,11 +2023,7 @@
     },
     {
      "id": "orchestrateur",
-     "issue": ""
-    },
-    {
-     "id": "mars",
-     "issue": ""
+     "issue": "contrôle de la pause de fin de journée, mars 2019 à 2021"
     }
    ],
    "date": "2026-12-22"
@@ -2196,19 +2040,11 @@
     },
     {
      "id": "avocat-du-diable",
-     "issue": ""
-    },
-    {
-     "id": "tout",
-     "issue": ""
+     "issue": "3 bloquants, tout accepté"
     },
     {
      "id": "hocs",
-     "issue": ""
-    },
-    {
-     "id": "sur",
-     "issue": ""
+     "issue": "GO avant lancement, GO sur le résultat"
     }
    ],
    "date": "2026-12-22"
@@ -2225,11 +2061,7 @@
     },
     {
      "id": "hocs",
-     "issue": ""
-    },
-    {
-     "id": "puis",
-     "issue": ""
+     "issue": "NO-GO sur la comparaison aux effets publiés, puis GO après correction par l'orchestrateur"
     }
    ],
    "date": "2026-12-22"
@@ -2263,11 +2095,7 @@
     },
     {
      "id": "hocs",
-     "issue": ""
-    },
-    {
-     "id": "trois",
-     "issue": ""
+     "issue": "GO, trois phrases corrigées par l'orchestrateur"
     }
    ],
    "date": "2026-12-22"
@@ -2288,11 +2116,7 @@
     },
     {
      "id": "hocs",
-     "issue": ""
-    },
-    {
-     "id": "puis",
-     "issue": ""
+     "issue": "NO-GO sur la première note, puis GO"
     }
    ],
    "date": "2026-12-22"
@@ -2326,11 +2150,7 @@
     },
     {
      "id": "hocs",
-     "issue": ""
-    },
-    {
-     "id": "corrig",
-     "issue": ""
+     "issue": "NO-GO pour une phrase, corrigée par l'orchestrateur avec la formulation demandée"
     }
    ],
    "date": "2026-12-22"
@@ -2347,15 +2167,7 @@
     },
     {
      "id": "hocs",
-     "issue": ""
-    },
-    {
-     "id": "une",
-     "issue": ""
-    },
-    {
-     "id": "le",
-     "issue": ""
+     "issue": "mesure GO, une phrase refusée puis corrigée ; leçon GO"
     },
     {
      "id": "markets-pedagogue",
@@ -2380,11 +2192,7 @@
     },
     {
      "id": "hocs",
-     "issue": ""
-    },
-    {
-     "id": "corrig",
-     "issue": ""
+     "issue": "NO-GO pour trois phrases, corrigées"
     }
    ],
    "date": "2026-12-22"
@@ -2397,11 +2205,7 @@
    "agents": [
     {
      "id": "avocat-du-diable",
-     "issue": ""
-    },
-    {
-     "id": "puis",
-     "issue": ""
+     "issue": "deux NO-GO : brouillon, puis version complète"
     },
     {
      "id": "markets-bot-dev",
@@ -2409,19 +2213,11 @@
     },
     {
      "id": "hocs",
-     "issue": ""
-    },
-    {
-     "id": "un",
-     "issue": ""
+     "issue": "lecteur GO ; un chiffre du protocole refusé puis corrigé"
     },
     {
      "id": "web-fetch",
-     "issue": ""
-    },
-    {
-     "id": "texte",
-     "issue": ""
+     "issue": "études : PDF non lisibles, texte extrait ensuite par l'orchestrateur"
     }
    ],
    "date": "2026-12-22"
@@ -2459,11 +2255,7 @@
     },
     {
      "id": "hocs",
-     "issue": ""
-    },
-    {
-     "id": "sans",
-     "issue": ""
+     "issue": "contrôle interrompu par l'orchestrateur, sans verdict"
     }
    ],
    "date": "2026-12-22"
@@ -2493,19 +2285,11 @@
    "agents": [
     {
      "id": "markets-bot-dev",
-     "issue": ""
-    },
-    {
-     "id": "53",
-     "issue": ""
+     "issue": "suivi et rapports, 53 fichiers de tests sur 53"
     },
     {
      "id": "avocat-du-diable",
-     "issue": ""
-    },
-    {
-     "id": "version",
-     "issue": ""
+     "issue": "règle de taille : GO avec conditions, version corrigée"
     }
    ],
    "date": "2026-12-22"
@@ -2539,11 +2323,7 @@
    "agents": [
     {
      "id": "avocat-du-diable",
-     "issue": ""
-    },
-    {
-     "id": "puis",
-     "issue": ""
+     "issue": "relecture du code : GO avec corrections, puis GO"
     },
     {
      "id": "hocs",
@@ -2572,11 +2352,7 @@
     },
     {
      "id": "markets-geopolitique",
-     "issue": ""
-    },
-    {
-     "id": "sources",
-     "issue": ""
+     "issue": "8 pistes, sources web"
     }
    ],
    "date": "2026-12-22"
@@ -2650,10 +2426,6 @@
     {
      "id": "hocs",
      "issue": ""
-    },
-    {
-     "id": "ponses",
-     "issue": ""
     }
    ],
    "date": "2026-12-23"
@@ -2670,19 +2442,7 @@
     },
     {
      "id": "hocs",
-     "issue": ""
-    },
-    {
-     "id": "deux",
-     "issue": ""
-    },
-    {
-     "id": "tout",
-     "issue": ""
-    },
-    {
-     "id": "puis",
-     "issue": ""
+     "issue": "NO-GO : une phrase, deux arrondis et un oubli dans le code ; tout corrigé, puis GO"
     }
    ],
    "date": "2026-12-23"
@@ -2699,27 +2459,11 @@
     },
     {
      "id": "avocat-du-diable",
-     "issue": ""
-    },
-    {
-     "id": "texte",
-     "issue": ""
+     "issue": "GO avec conditions, texte durci"
     },
     {
      "id": "hocs",
-     "issue": ""
-    },
-    {
-     "id": "deux",
-     "issue": ""
-    },
-    {
-     "id": "corrig",
-     "issue": ""
-    },
-    {
-     "id": "pas",
-     "issue": ""
+     "issue": "NO-GO : chiffres justes, deux précisions manquantes dans le texte ; corrigées, pas de second passage"
     }
    ],
    "date": "2026-12-23"
@@ -2757,22 +2501,219 @@
     },
     {
      "id": "hocs",
-     "issue": ""
-    },
-    {
-     "id": "puis",
-     "issue": ""
-    },
-    {
-     "id": "corrig",
-     "issue": ""
-    },
-    {
-     "id": "puis",
-     "issue": ""
+     "issue": "GO sur le texte avant adoption ; puis deux NO-GO sur le code et une phrase, corrigés, puis GO"
     }
    ],
    "date": "2026-12-23"
+  },
+  {
+   "n": 150,
+   "axe": "A",
+   "titre": "Outils prêts pour l'or et pour une idée de séance",
+   "dire": "les outils sont prêts à suivre une idée qui s'ouvre et se ferme dans la même séance.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "reprise et suite de tests"
+    },
+    {
+     "id": "hocs",
+     "issue": "GO pour les tâches 151 et 152 et pour l'or"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "n": 151,
+   "axe": "C",
+   "titre": "L'or : deux idées publiées refusées avant calcul",
+   "dire": "deux idées connues sur l'or rapportent moins que leurs frais, je ne les ai pas testées.",
+   "agents": [
+    {
+     "id": "avocat-du-diable",
+     "issue": "NO-GO pour les deux idées"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "n": 152,
+   "axe": "C",
+   "titre": "Vrais prix de l'or et du Nasdaq, 2010 à 2026",
+   "dire": "on a maintenant seize ans de vrais prix de l'or et du Nasdaq, contrôlés, avec une partie mise de côté pour le test final.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "import, gel, contrôles"
+    },
+    {
+     "id": "hocs",
+     "issue": "import GO ; gel NO-GO, corrigé, puis GO ; sauvegarde GO"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "n": 153,
+   "axe": "C",
+   "titre": "Criblage de séance sur l'or : écrit, pas lancé",
+   "dire": "les données de l'or sont bonnes, mais aucune idée connue n'y gagne assez pour mériter un test aujourd'hui.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "protocole et calcul"
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": "NO-GO pour lancer, sept corrections reportées"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "n": 154,
+   "axe": "C",
+   "titre": "Suivre les tendances sur vingt marchés : chances calculées, pas d'achat",
+   "dire": "suivre les tendances sur vingt marchés marche sans doute un peu, mais nos données sont trop courtes pour le prouver, donc je n'achète rien.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "calcul et sources"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "n": 155,
+   "axe": "B",
+   "titre": "Rejouer à la main de vraies séances du NQ",
+   "dire": "tu peux maintenant t'entraîner sur de vraies séances du Nasdaq, et savoir si tu fais mieux que le hasard.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "page, programme et tests"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "n": 156,
+   "axe": "C",
+   "titre": "Criblages 7, 8 et 9 : protocole figé avant tout calcul",
+   "dire": "trois grandes recherches sont prêtes sur l'or et le Nasdaq, avec les mêmes barres qu'avant.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "protocole, programme et tests"
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": "GO avec corrections, toutes reportées"
+    }
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "n": 157,
+   "axe": "C",
+   "titre": "Criblage 7 : l'or en séance, rien ne passe",
+   "dire": "plus de mille façons de trader l'or dans la journée, aucune ne passe nos règles.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "calcul"
+    },
+    {
+     "id": "hocs",
+     "issue": "GO pour les chiffres, meilleur essai recalculé à part à l'identique ; NO-GO pour des phrases trop fortes de la note, corrigées"
+    }
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "n": 158,
+   "axe": "C",
+   "titre": "Criblage 8 : le Nasdaq avec de vrais volumes, rien ne passe",
+   "dire": "même avec les vrais volumes du Nasdaq, aucune idée simple ne ressort.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "calcul"
+    },
+    {
+     "id": "hocs",
+     "issue": "GO pour les chiffres"
+    }
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "n": 159,
+   "axe": "C",
+   "titre": "Criblage 9 : l'or et le Nasdaq ne s'annoncent pas l'un l'autre de façon exploitable",
+   "dire": "je n'ai trouvé aucun moyen rentable de prévoir l'or avec le Nasdaq, ni l'inverse.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "calcul"
+    },
+    {
+     "id": "hocs",
+     "issue": "GO pour les chiffres"
+    }
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "n": 160,
+   "axe": "C",
+   "titre": "Ce que « rien ne passe » veut dire, et atlas de l'or et du Nasdaq",
+   "dire": "nos recherches voient bien un gain de 0,20 % par trade, mais presque jamais un gain de 0,10 %.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "programmes et note"
+    },
+    {
+     "id": "hocs",
+     "issue": "GO, une retouche faite"
+    }
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "n": 161,
+   "axe": "A",
+   "titre": "L'usine sait lire les vrais prix du Nasdaq et de l'or",
+   "dire": "l'usine lit maintenant les vrais prix, mais attend encore ses contrôles avant de juger une idée dessus.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "code et tests"
+    },
+    {
+     "id": "hocs",
+     "issue": "NO-GO : une fiche Nasdaq aurait compté au registre sans jamais pouvoir passer ; corrigé par un refus avant enregistrement, avec test"
+    }
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "n": 162,
+   "axe": "C",
+   "titre": "L'or sur plusieurs jours : chances calculées, criblage 10 pas lancé",
+   "dire": "dix ans d'or ne suffisent pas pour trier 2 000 idées de plusieurs jours, donc je n'ai pas lancé la recherche.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "calcul et simulation"
+    },
+    {
+     "id": "hocs",
+     "issue": "GO pour le calcul et la décision ; NO-GO pour une phrase de la note, corrigée"
+    }
+   ],
+   "date": "2026-12-24"
   }
  ],
  "strategies": {

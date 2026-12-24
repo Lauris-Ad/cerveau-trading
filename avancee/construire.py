@@ -21,7 +21,7 @@ def main(journal, backlog, registre):
             ag = re.search(r"\*\*Agents\*\*\s*:?\s*(.+)", corps)      # rituels de l'Équipe (organigramme)
             dt = re.search(r"\*\*Date\*\*\s*:?\s*(\d{4}-\d{2}-\d{2})", corps)
             membres = []
-            for morceau in re.split(r"[,;·]", ag.group(1)) if ag else []:
+            for morceau in re.split(r"[,;·](?![^()]*\))", ag.group(1)) if ag else []:
                 mm = re.search(r"`?\[{0,2}([a-z0-9][a-z0-9\-]+)\]{0,2}`?\s*(?:\(([^)]*)\))?", morceau.strip())
                 if mm:
                     membres.append({"id": mm.group(1), "issue": (mm.group(2) or "").strip()})
