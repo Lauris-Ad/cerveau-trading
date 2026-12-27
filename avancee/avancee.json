@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27 03:19",
+ "maj": "2026-12-27 03:30",
  "cycles": [
   {
    "n": 1,
@@ -2916,6 +2916,27 @@
     },
     {
      "id": "markets-backtest",
+     "issue": "examinés dans le cloud, sur des copies"
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "n": 173,
+   "axe": "A",
+   "titre": "École des agents, suite : l'avocat du diable et l'agent recherche passent leur examen",
+   "dire": "l'avocat du diable a trouvé les huit pièges sur huit, et trois stratégies de séance célèbres ne gagnent presque plus rien.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "dossiers, clés, notes"
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": ""
+    },
+    {
+     "id": "markets-geopolitique",
      "issue": "examinés dans le cloud, sur des copies"
     }
    ],
