@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27 16:41",
+ "maj": "2026-12-27 16:45",
  "cycles": [
   {
    "n": 1,
@@ -3036,6 +3036,19 @@
    "axe": "C",
    "titre": "Banc d'entrées sur 100 autres cryptos : 193 110 entrées de plus, même réponse",
    "dire": "sur 100 autres cryptos et 193 110 entrées de plus, même réponse : aucune différence avant et après le 21 décembre.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "n": 180,
+   "axe": "C",
+   "titre": "Banc d'entrées en direct sur le Nasdaq et le S&P 500, dès la séance du 28 décembre",
+   "dire": "dès la séance de lundi, ton PC simulera environ 1 300 entrées par jour sur le Nasdaq et le S&P 500, avec des règles écrites d'avance.",
    "agents": [
     {
      "id": "orchestrateur",
