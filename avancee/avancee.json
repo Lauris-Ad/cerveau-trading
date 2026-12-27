@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24 03:29",
+ "maj": "2026-12-27 02:51",
  "cycles": [
   {
    "n": 1,
@@ -2711,6 +2711,124 @@
     {
      "id": "hocs",
      "issue": "GO pour le calcul et la décision ; NO-GO pour une phrase de la note, corrigée"
+    }
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "n": 163,
+   "axe": "A",
+   "titre": "Dashboard : cartes nouvelles, pages plus rapides, photos d'options vérifiées",
+   "dire": "le dashboard est plus clair et plus rapide, et il prévient quand le niveau gamma du Nasdaq n'est pas fiable.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "code, tests, notes"
+    },
+    {
+     "id": "markets-bot-dev",
+     "issue": "orderflow BTC"
+    },
+    {
+     "id": "markets-geopolitique",
+     "issue": "recherche d'études"
+    },
+    {
+     "id": "hocs",
+     "issue": "NO-GO, GO, NO-GO, NO-GO, NO-GO, puis au 6e passage cinq points GO et un NO-GO ; tout corrigé"
+    }
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "n": 164,
+   "axe": "C",
+   "titre": "Douze ans de gamma : la séance suivante est plus agitée, mais le VIX l'annonçait déjà",
+   "dire": "après un gamma négatif, le S&P 500 bouge 2,3 fois plus à la séance suivante, mais le VIX l'annonçait déjà : le gamma n'ajoute rien de sûr.",
+   "agents": [
+    {
+     "id": "avocat-du-diable",
+     "issue": "GO avec sept corrections, reprises avant le calcul"
+    },
+    {
+     "id": "orchestrateur",
+     "issue": "protocole, calcul, note"
+    },
+    {
+     "id": "hocs",
+     "issue": "calcul refait à part : GO ; cinq phrases de la note et une de la tâche 163 : NO-GO, corrigées, puis GO"
+    }
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "n": 165,
+   "axe": "A",
+   "titre": "De combien la séance peut bouger : une fourchette avant chaque séance",
+   "dire": "avant chaque séance, le dashboard dit de combien le Nasdaq et le S&P 500 peuvent bouger, sans dire dans quel sens.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "protocole, calcul, carte"
+    },
+    {
+     "id": "hocs",
+     "issue": "NO-GO sur la note et la carte NQ/ES, corrigées ; puis GO, avec deux phrases reprises"
+    }
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "n": 166,
+   "axe": "B",
+   "titre": "Le stop, l'objectif et le hasard : leçon 50 et sa mesure",
+   "dire": "au hasard, viser deux fois plus loin que son stop gagne 1 fois sur 3, et ça ne rapporte rien : une bonne méthode doit faire mieux.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "protocole, calcul, carte, note"
+    },
+    {
+     "id": "markets-pedagogue",
+     "issue": "leçon 50 et son quiz"
+    },
+    {
+     "id": "hocs",
+     "issue": "mesure, carte et chiffres de la leçon : GO ; deux mots de la leçon pas expliqués : NO-GO, ajoutés"
+    }
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "n": 167,
+   "axe": "A",
+   "titre": "Paper trading prêt pour une idée de séance",
+   "dire": "le paper trading sait maintenant gérer les jours où la Bourse ferme plus tôt.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "code, tests"
+    },
+    {
+     "id": "hocs",
+     "issue": "GO"
+    }
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "n": 168,
+   "axe": "A",
+   "titre": "Photos d'options : les trous comptent, et la cause est souvent le PC refermé",
+   "dire": "les jours de bourse, laisse le PC branché et ouvert de 15 h 25 à 22 h 15 : c'est la première cause des photos d'options perdues.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "code, tests, note"
+    },
+    {
+     "id": "hocs",
+     "issue": "règle, comptes, collecteur et carte : GO ; la cause d'une séance et la question 165 : NO-GO, corrigées"
     }
    ],
    "date": "2026-12-24"

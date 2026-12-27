@@ -1384,5 +1384,61 @@
 "episode": "e49",
 "q": "Un stop plus large fait-il gagner de l'argent ?",
 "r": "Non. Il est seulement touché moins souvent et coûte plus. Sans direction, le résultat moyen d'une entrée au hasard reste moins les frais."
+},
+{
+"id": "l50-q1",
+"lecon": "50",
+"episode": "e50",
+"q": "Stop 65 points, objectif 130 points : quel est le taux d'équilibre avant frais ?",
+"r": "33,3 % : 65 ÷ (65 + 130)."
+},
+{
+"id": "l50-q2",
+"lecon": "50",
+"episode": "e50",
+"q": "À 2 pour 1, combien de fois le hasard touche-t-il l'objectif en premier ?",
+"r": "Environ 1 fois sur 3 : 33,6 % à 15 h 30, parmi les trades qui touchent l'un des deux. C'est presque exactement le taux d'équilibre."
+},
+{
+"id": "l50-q3",
+"lecon": "50",
+"episode": "e50",
+"q": "Pourquoi un rapport de 2 pour 1 ne suffit-il pas à gagner ?",
+"r": "L'objectif est deux fois plus loin, donc touché deux fois moins souvent que le stop. Au hasard, gains et pertes s'annulent, et il reste les frais à payer."
+},
+{
+"id": "l50-q4",
+"lecon": "50",
+"episode": "e50",
+"q": "Pour ce même couple, quel est le taux d'équilibre frais compris ?",
+"r": "34,4 % : (65 + 2) ÷ (65 + 130), avec 2 points de frais."
+},
+{
+"id": "l50-q5",
+"lecon": "50",
+"episode": "e50",
+"q": "Quelqu'un annonce 65 % de réussite. Quelle question poses-tu ?",
+"r": "« Que ferait le hasard avec le même stop et le même objectif ? » Avec un objectif deux fois plus proche que le stop, le hasard fait déjà 65 sur 100."
+},
+{
+"id": "l50-q6",
+"lecon": "50",
+"episode": "e50",
+"q": "Sans stop, à quelle fréquence le prix fait-il un demi-milieu dans ton sens à 15 h 30, puis à 20 h ?",
+"r": "43 fois sur 100 à 15 h 30, et 12 fois sur 100 à 20 h."
+},
+{
+"id": "l50-q7",
+"lecon": "50",
+"episode": "e50",
+"q": "Entre 15 h 30 et 21 h, que devient le groupe « ni l'un ni l'autre » ?",
+"r": "Il grandit beaucoup : de 2 à 55 entrées sur 100, avec un stop à 0,20 milieu et un objectif à 0,40 milieu."
+},
+{
+"id": "l50-q8",
+"lecon": "50",
+"episode": "e50",
+"q": "Cite deux limites de ces tableaux.",
+"r": "Deux parmi : c'est le passé (2010 à 2021) ; c'est l'indice, pas le contrat ; le stop est supposé exécuté à son prix alors qu'il glisse ; ce sont des entrées au hasard ; les chiffres valent moins quand le VIX est à 25 ou plus."
 }
 ]
