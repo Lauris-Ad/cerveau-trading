@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27 03:30",
+ "maj": "2026-12-27 03:42",
  "cycles": [
   {
    "n": 1,
@@ -2937,6 +2937,31 @@
     },
     {
      "id": "markets-geopolitique",
+     "issue": "examinés dans le cloud, sur des copies"
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "n": 174,
+   "axe": "A",
+   "titre": "École des agents, fin : les neuf agents ont passé leur examen",
+   "dire": "les neuf agents ont passé leur examen, deux consignes ont été améliorées et les autres étaient déjà bonnes.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "exercices, tests cachés, notes"
+    },
+    {
+     "id": "markets-bot-dev",
+     "issue": ""
+    },
+    {
+     "id": "markets-pedagogue",
+     "issue": ""
+    },
+    {
+     "id": "markets-data-dashboard",
      "issue": "examinés dans le cloud, sur des copies"
     }
    ],
