@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27 03:42",
+ "maj": "2026-12-27 10:56",
  "cycles": [
   {
    "n": 1,
@@ -2963,6 +2963,19 @@
     {
      "id": "markets-data-dashboard",
      "issue": "examinés dans le cloud, sur des copies"
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "n": 175,
+   "axe": "C",
+   "titre": "Trois décisions de Lauris appliquées",
+   "dire": "tes trois réponses sont appliquées, et le premier test sur les options peut commencer à partir du 30 décembre.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": ""
     }
    ],
    "date": "2026-12-27"
