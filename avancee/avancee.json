@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27 10:56",
+ "maj": "2026-12-27 16:41",
  "cycles": [
   {
    "n": 1,
@@ -2972,6 +2972,70 @@
    "axe": "C",
    "titre": "Trois décisions de Lauris appliquées",
    "dire": "tes trois réponses sont appliquées, et le premier test sur les options peut commencer à partir du 30 décembre.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "n": 176,
+   "axe": "C",
+   "titre": "Banc d'entrées : 5,4 millions d'entrées simulées, avant et après la mise à jour du 21 décembre",
+   "dire": "plus de cinq millions d'entrées simulées : la mise à jour du 21 décembre n'a pas changé le résultat des trades, et les gagnants d'une semaine ne gagnent plus la suivante.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "méthode, code"
+    },
+    {
+     "id": "hocs",
+     "issue": "contrôle indépendant dans le cloud, tout refait avec son propre code"
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "n": 177,
+   "axe": "A",
+   "titre": "Journal « Plan gamma » : niveaux de Yahoo corrigés",
+   "dire": "le journal « Plan gamma » n'utilise plus les mauvais calculs de Yahoo quand on peut les corriger, mais 5 séances sur 10 corrigées au Nasdaq restent douteuses.",
+   "agents": [
+    {
+     "id": "markets-bot-dev",
+     "issue": ""
+    },
+    {
+     "id": "puis",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "n": 178,
+   "axe": "A",
+   "titre": "Paper trade : la vraie cause d'un signal manqué",
+   "dire": "quand un trade fictif est manqué, le dashboard dit maintenant pourquoi : PC éteint, en veille, internet coupé ou programme en panne.",
+   "agents": [
+    {
+     "id": "markets-bot-dev",
+     "issue": ""
+    },
+    {
+     "id": "puis",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "n": 179,
+   "axe": "C",
+   "titre": "Banc d'entrées sur 100 autres cryptos : 193 110 entrées de plus, même réponse",
+   "dire": "sur 100 autres cryptos et 193 110 entrées de plus, même réponse : aucune différence avant et après le 21 décembre.",
    "agents": [
     {
      "id": "orchestrateur",
