@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27 02:51",
+ "maj": "2026-12-27 03:19",
  "cycles": [
   {
    "n": 1,
@@ -2832,6 +2832,94 @@
     }
    ],
    "date": "2026-12-24"
+  },
+  {
+   "n": 169,
+   "axe": "C",
+   "titre": "Tournoi d'idées : aucune idée publiée n'a une vraie chance chez nous",
+   "dire": "j'ai cherché 18 idées publiées et aucune n'a une vraie chance de passer nos critères avec nos données.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "protocole, consignes, tri par script"
+    },
+    {
+     "id": "markets-geopolitique",
+     "issue": "8 recherches"
+    },
+    {
+     "id": "hocs",
+     "issue": "NO-GO sur 4 points de la note, corrigés ; puis GO"
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "n": 170,
+   "axe": "C",
+   "titre": "L'argent fictif après six semaines",
+   "dire": "après six semaines d'argent fictif, aucune idée ne gagne, mais 36 trades, c'est trop peu pour conclure.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "script, note, test corrigé"
+    },
+    {
+     "id": "hocs",
+     "issue": "NO-GO sur la cause des signaux manqués et sur les prix comparés, corrigés ; puis GO"
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "n": 171,
+   "axe": "A",
+   "titre": "Paper trading : la pire baisse se mesure sur tout le portefeuille",
+   "dire": "le paper trading voit maintenant quand plusieurs marchés baissent en même temps.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "consigne, relecture, retouches, installation"
+    },
+    {
+     "id": "markets-bot-dev",
+     "issue": "code et tests"
+    },
+    {
+     "id": "hocs",
+     "issue": "GO"
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "n": 172,
+   "axe": "A",
+   "titre": "L'école des agents : une consigne ne change que si un examen le prouve",
+   "dire": "quatre agents ont passé un examen : deux nouvelles consignes adoptées, deux anciennes gardées, sur peu d'exercices.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "examens, clés, notes"
+    },
+    {
+     "id": "hocs",
+     "issue": ""
+    },
+    {
+     "id": "eclaireur",
+     "issue": ""
+    },
+    {
+     "id": "knowledge-keeper",
+     "issue": ""
+    },
+    {
+     "id": "markets-backtest",
+     "issue": "examinés dans le cloud, sur des copies"
+    }
+   ],
+   "date": "2026-12-27"
   }
  ],
  "strategies": {
