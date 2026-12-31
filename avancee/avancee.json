@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27 16:45",
+ "maj": "2026-12-31 02:25",
  "cycles": [
   {
    "n": 1,
@@ -3056,6 +3056,87 @@
     }
    ],
    "date": "2026-12-27"
+  },
+  {
+   "n": 181,
+   "axe": "C",
+   "titre": "Cinq TikToks de Lauris : 320 règles sur dix ans de Nasdaq, zéro ne passe",
+   "dire": "j'ai testé 320 règles tirées de tes TikToks sur dix ans de Nasdaq, et aucune ne gagne assez pour battre le hasard.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "vidéos lues sur le PC, protocole, code"
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": "relecture"
+    }
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "n": 182,
+   "axe": "C",
+   "titre": "Deux comptes Lucid 50K : les vraies chances",
+   "dire": "sans stratégie prouvée, un compte Lucid 50K ne paie qu'environ une fois sur dix, et deux comptes avec les mêmes trades n'y changent rien.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": "règles, simulation, code"
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": "deux relectures : GO avec corrections, toutes faites"
+    }
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "n": 183,
+   "axe": "A",
+   "titre": "Banc E : le point de comparaison était faussé, corrigé avant toute lecture",
+   "dire": "j'ai trouvé et corrigé un défaut qui aurait pu nous faire croire à de fausses bonnes règles fin janvier.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": ""
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": "relecture"
+    }
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "n": 184,
+   "axe": "C",
+   "titre": "Monter son stop au prix d'entrée : ça ne change pas le gain",
+   "dire": "monter ton stop au prix d'entrée te fait perdre moins souvent, mais gagner moins souvent aussi : au total, ça ne rapporte rien de plus.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": ""
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": "relecture : tient"
+    }
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "n": 185,
+   "axe": "C",
+   "titre": "Un programme qui apprend à combiner les signaux : un petit indice, pas une stratégie",
+   "dire": "un programme qui apprend tout seul a trouvé un petit indice sur le Nasdaq en fin de séance, mais l'or ne le confirme pas : on ne mise rien dessus.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-31"
   }
  ],
  "strategies": {
