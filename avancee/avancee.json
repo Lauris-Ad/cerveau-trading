@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31 03:07",
+ "maj": "2026-12-31 03:29",
  "cycles": [
   {
    "n": 1,
@@ -3203,6 +3203,53 @@
     {
      "id": "orchestrateur",
      "issue": ""
+    }
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "n": 191,
+   "axe": "C",
+   "titre": "Nos deux idées publiées les plus proches, jouées sur un compte Lucid 50K : pas assez",
+   "dire": "nos deux idées publiées les plus proches ne donnent pas assez pour un compte Lucid : entre une chance sur sept et une sur quatre d'avoir un retrait, si on compte la moitié de leur avantage.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": ""
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": "relecture des cycles 191 à 193"
+    }
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "n": 192,
+   "axe": "A",
+   "titre": "Trois comptes Lucid 50K d'essai, en argent fictif, suivis chaque jour",
+   "dire": "tu as maintenant trois comptes Lucid 50K d'essai, en argent fictif, qui avancent tout seuls chaque jour sur ton dashboard.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "n": 193,
+   "axe": "C",
+   "titre": "La zone de bruit se retrouve sur le vrai Nasdaq : notre piste la plus proche, pas une preuve",
+   "dire": "la zone de bruit sur le Nasdaq est notre piste la plus proche, mais même dans le bon cas, un compte Lucid sur trois seulement irait jusqu'à un retrait.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": ""
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": "calcul refait de zéro, mêmes chiffres"
     }
    ],
    "date": "2026-12-31"
