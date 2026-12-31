@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31 03:29",
+ "maj": "2026-12-31 03:30",
  "cycles": [
   {
    "n": 1,
@@ -3250,6 +3250,19 @@
     {
      "id": "avocat-du-diable",
      "issue": "calcul refait de zéro, mêmes chiffres"
+    }
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "n": 194,
+   "axe": "C",
+   "titre": "La zone de bruit et l'ORB sur l'or : non",
+   "dire": "j'ai cherché une deuxième méthode sur l'or pour ton deuxième compte, et ces deux règles n'y marchent pas.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": ""
     }
    ],
    "date": "2026-12-31"
