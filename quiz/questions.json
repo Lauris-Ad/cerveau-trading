@@ -1440,5 +1440,61 @@
 "episode": "e50",
 "q": "Cite deux limites de ces tableaux.",
 "r": "Deux parmi : c'est le passé (2010 à 2021) ; c'est l'indice, pas le contrat ; le stop est supposé exécuté à son prix alors qu'il glisse ; ce sont des entrées au hasard ; les chiffres valent moins quand le VIX est à 25 ou plus."
+},
+{
+"id": "l51-q1",
+"lecon": "51",
+"episode": "e51",
+"q": "Quel est le vrai capital d'un compte 50K dont la perte maximale est de 2 000 $ ?",
+"r": "2 000 $ : la perte permise. Les 50 000 $ ne sont qu'un nombre de départ."
+},
+{
+"id": "l51-q2",
+"lecon": "51",
+"episode": "e51",
+"q": "Ton plus haut solde de fin de journée est de 51 200 $, avec une perte maximale de 2 000 $ qui suit. Où est le plancher ?",
+"r": "À 49 200 $ : 51 200 − 2 000. Il ne redescend pas si tu perds ensuite."
+},
+{
+"id": "l51-q3",
+"lecon": "51",
+"episode": "e51",
+"q": "Pourquoi un plancher qui monte rend-il l'évaluation plus difficile ?",
+"r": "Rendre une partie de ses gains réduit la marge, même quand on est encore gagnant. Au hasard et avant frais, la chance passe de 40 % à environ 1 sur 4."
+},
+{
+"id": "l51-q4",
+"lecon": "51",
+"episode": "e51",
+"q": "Ton meilleur jour est de 1 500 $ et la règle est de 40 %. Quel profit total faut-il ?",
+"r": "3 750 $ : 1 500 ÷ 0,40."
+},
+{
+"id": "l51-q5",
+"lecon": "51",
+"episode": "e51",
+"q": "Quelle est la formule du gain moyen d'un compte ?",
+"r": "Chance de retrait × argent reçu − prix du compte."
+},
+{
+"id": "l51-q6",
+"lecon": "51",
+"episode": "e51",
+"q": "Deux comptes avec les mêmes trades : que doubles-tu, et que ne doubles-tu pas ?",
+"r": "Tu doubles le prix et le gain possible. Tu ne doubles pas les chances : les deux comptes réussissent ou échouent ensemble."
+},
+{
+"id": "l51-q7",
+"lecon": "51",
+"episode": "e51",
+"q": "Avec 1 MNQ et un stop de 150 points, combien risques-tu ?",
+"r": "300 $, plus environ 4 $ de frais : 150 points × 2 $."
+},
+{
+"id": "l51-q8",
+"lecon": "51",
+"episode": "e51",
+"q": "Que prouve un certificat de compte financé, et que ne prouve-t-il pas ?",
+"r": "Il prouve une évaluation réussie. Il ne prouve ni un retrait, ni le nombre de comptes perdus avant."
 }
 ]

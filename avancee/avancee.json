@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31 02:25",
+ "maj": "2026-12-31 03:07",
  "cycles": [
   {
    "n": 1,
@@ -3130,6 +3130,75 @@
    "axe": "C",
    "titre": "Un programme qui apprend à combiner les signaux : un petit indice, pas une stratégie",
    "dire": "un programme qui apprend tout seul a trouvé un petit indice sur le Nasdaq en fin de séance, mais l'or ne le confirme pas : on ne mise rien dessus.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "n": 186,
+   "axe": "C",
+   "titre": "Gamma négatif la veille et dernière demi-heure du Nasdaq : même sens que l'étude, pas prouvé, et trop rare",
+   "dire": "après un gamma négatif, la fin de séance du Nasdaq suit plutôt la journée, mais ce n'est pas prouvé et ça n'arrive qu'une dizaine de fois par an : trop peu pour un compte Lucid.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": ""
+    },
+    {
+     "id": "avocat-du-diable",
+     "issue": "relecture des cycles 185 à 187"
+    }
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "n": 187,
+   "axe": "C",
+   "titre": "Donner le gamma au programme qui apprend : ça ne l'aide pas",
+   "dire": "j'ai donné le gamma de la veille au programme qui apprend, et il ne prédit pas mieux : pas de raison d'acheter des données d'options pour ça.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "n": 188,
+   "axe": "A",
+   "titre": "Page « Marché » du téléphone : la partie Nasdaq ne se vide plus quand Yahoo n'envoie pas de prix",
+   "dire": "sur ton téléphone, la partie Nasdaq de la page Marché reste remplie même quand Yahoo est en panne.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "n": 189,
+   "axe": "C",
+   "titre": "Jours d'inflation, d'emploi et de Fed : aucune suite jouable sur le Nasdaq",
+   "dire": "j'ai testé les jours d'inflation, d'emploi et de Fed sur dix ans de Nasdaq, et suivre la réaction, ou la prendre à l'envers, ne rapporte rien.",
+   "agents": [
+    {
+     "id": "orchestrateur",
+     "issue": ""
+    }
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "n": 190,
+   "axe": "B",
+   "titre": "Leçon 51 : ce que tu achètes vraiment avec un compte prop firm",
+   "dire": "j'ai écrit une leçon sur les comptes prop firm : ton vrai capital sur un 50K, c'est 2 000 dollars.",
    "agents": [
     {
      "id": "orchestrateur",
